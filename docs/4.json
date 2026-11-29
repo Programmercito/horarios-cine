@@ -2,9 +2,182 @@
   "ciudades": [
     {
       "ciudad": "Santa Cruz",
-      "peliculas": []
+      "peliculas": [
+        {
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [],
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
+        },
+        {
+          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+          "horarios": [
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "10:20"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "12:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "13:30"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "15:10"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "16:50"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "21:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "10:30"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "13:40"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "17:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "20:20"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "11:30"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "14:40"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "18:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "21:20"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "12:30"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "15:40"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "19:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "19:40"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "22:20"
+            },
+            {
+              "idioma": "Subtitulada",
+              "formato": "2D",
+              "horario": "18:30"
+            },
+            {
+              "idioma": "Subtitulada",
+              "formato": "2D",
+              "horario": "20:00"
+            },
+            {
+              "idioma": "Subtitulada",
+              "formato": "2D",
+              "horario": "21:50"
+            }
+          ],
+          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f"
+        },
+        {
+          "titulo": "LA NUEVA FOCKER",
+          "horarios": [
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "10:20"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "12:40"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "15:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "17:20"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "19:40"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "22:00"
+            },
+            {
+              "idioma": "Subtitulada",
+              "formato": "2D",
+              "horario": "14:30"
+            },
+            {
+              "idioma": "Subtitulada",
+              "formato": "2D",
+              "horario": "18:40"
+            },
+            {
+              "idioma": "Subtitulada",
+              "formato": "2D",
+              "horario": "22:20"
+            }
+          ],
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea"
+        }
+      ]
     }
   ],
   "cine": "CINEMARK",
-  "fecha": "1/11/2026"
+  "fecha": "29/11/2026"
 }
