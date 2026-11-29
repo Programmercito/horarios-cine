@@ -815,38 +815,22 @@
           "titulo": "LA NUEVA FOCKER",
           "horarios": [
             {
-              "horario": "12:00",
+              "horario": "12:30",
               "idioma": "Español",
               "formato": "2D PLUS"
             },
             {
-              "horario": "14:15",
+              "horario": "14:45",
               "idioma": "Español",
               "formato": "2D PLUS"
             },
             {
-              "horario": "19:00",
-              "idioma": "Español",
-              "formato": "2D PLUS + STAND UP"
+              "horario": "19:30",
+              "idioma": "Ingles",
+              "formato": "2D PLUS SUB"
             },
             {
               "horario": "21:45",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            }
-          ]
-        },
-        {
-          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1",
-          "titulo": "EL GATO CON SOMBRERO",
-          "horarios": [
-            {
-              "horario": "12:10",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "16:30",
               "idioma": "Español",
               "formato": "2D PLUS"
             }
@@ -858,6 +842,17 @@
           "horarios": [
             {
               "horario": "14:40",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            }
+          ]
+        },
+        {
+          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1",
+          "titulo": "EL GATO CON SOMBRERO",
+          "horarios": [
+            {
+              "horario": "17:00",
               "idioma": "Español",
               "formato": "2D PLUS"
             }
@@ -1208,5 +1203,5 @@
     }
   ],
   "cine": "MULTICINE",
-  "fecha": "28/11/2026"
+  "fecha": "29/11/2026"
 }
