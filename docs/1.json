@@ -3,1200 +3,15 @@
     {
       "peliculas": [
         {
-          "titulo": "BLUE LOCK",
+          "titulo": "EL VIENTRE DEL DIABLO",
           "horarios": [
-            {
-              "horario": "13:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "78e15c3b-bb9c-465a-a0b0-ef53a9de0937"
-        },
-        {
-          "titulo": "EL HELADERO: DULCE SABOR A MUERTE",
-          "horarios": [
-            {
-              "horario": "11:10",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "13:20",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "15:30",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "17:40",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "19:50",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "22:00",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            }
-          ],
-          "id": "ead810e3-c563-4be8-b8de-d777745e1b1b"
-        },
-        {
-          "titulo": "ESTACION ZOMBIE (RE)",
-          "horarios": [
-            {
-              "horario": "17:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "64a891ec-827f-4570-bbf9-d478799b526c"
-        },
-        {
-          "titulo": "SENSATEZ Y SENTIMIENTO",
-          "horarios": [
-            {
-              "horario": "13:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:05",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "8174c3dc-df56-4e01-9487-ab2c1dc08755"
-        },
-        {
-          "titulo": "WILDWOOD: EL BOSQUE SALVAJE",
-          "horarios": [
-            {
-              "horario": "10:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:25",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "11:15",
-              "idioma": "DOB",
-              "formato": "4D E-Motion 2D"
-            },
-            {
-              "horario": "14:10",
-              "idioma": "DOB",
-              "formato": "4D E-Motion 2D"
-            },
-            {
-              "horario": "17:05",
-              "idioma": "DOB",
-              "formato": "4D E-Motion 2D"
-            }
-          ],
-          "id": "8748a0c8-5398-4e98-a477-812886089ac4"
-        },
-        {
-          "titulo": "CARS (20 ANIVERSARIO)",
-          "horarios": [
-            {
-              "horario": "10:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "11:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "085b227c-8969-43dd-b877-ff185d828498"
-        },
-        {
-          "titulo": "CLAYFACE",
-          "horarios": [
-            {
-              "horario": "12:40",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "15:00",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "17:30",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "22:30",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            }
-          ],
-          "id": "10971a95-b0cf-445d-b510-ebca382a5941"
-        },
-        {
-          "titulo": "COYOTE VS. ACME",
-          "horarios": [
-            {
-              "horario": "10:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "12:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "12:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "b2ece7ba-1984-4828-928c-58103b0c0fb7"
-        },
-        {
-          "titulo": "EN EL CORAZON DE LA BESTIA",
-          "horarios": [
-            {
-              "horario": "10:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "9115ed95-30f0-4d6c-9396-68eb25abcd4f"
-        },
-        {
-          "titulo": "GRIN: EL JUEGO DE LA OUIJA",
-          "horarios": [
-            {
-              "horario": "16:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:25",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "3faf2b97-7049-4409-909c-de3ff7c1d165"
-        },
-        {
-          "titulo": "LA CAIDA DE LA BALLENA",
-          "horarios": [
-            {
-              "horario": "12:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "3629c5b8-6480-4a3e-a288-91b266275a24"
-        },
-        {
-          "titulo": "LA LEYENDA DEL TEMPLO DE ORO",
-          "horarios": [
-            {
-              "horario": "10:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "0a8304a7-4259-4c3f-8ebe-db8143dc71e9"
-        },
-        {
-          "titulo": "MADRE SINIESTRA",
-          "horarios": [
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "4D E-Motion 2D"
-            },
-            {
-              "horario": "22:15",
-              "idioma": "DOB",
-              "formato": "4D E-Motion 2D"
-            }
-          ],
-          "id": "7074110a-09ec-46f2-a7c9-ce0d5d857c3f"
-        },
-        {
-          "titulo": "RESIDENT EVIL: NOCHE CERO",
-          "horarios": [
-            {
-              "horario": "15:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "ede0f53c-40e3-474f-a8f9-43eee1b868ef"
-        },
-        {
-          "titulo": "SPIDER-MAN: UN NUEVO DIA",
-          "horarios": [
-            {
-              "horario": "10:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "55908319-2beb-434d-9b88-17ecdb950521"
-        },
-        {
-          "titulo": "STREET FIGHTER: LA PELICULA",
-          "horarios": [
-            {
-              "horario": "11:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "847a8a53-7976-468d-bc35-b59f64f995d9"
-        },
-        {
-          "titulo": "TERROR EN EL AMAZONAS: BOIUNA",
-          "horarios": [
-            {
-              "horario": "15:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "0f1aba11-d6dd-4ca4-a1ea-5dc2bd850792"
-        }
-      ],
-      "ciudad": "Santa Cruz Av. Trompillo"
-    },
-    {
-      "peliculas": [
-        {
-          "titulo": "BLUE LOCK",
-          "horarios": [
-            {
-              "horario": "16:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "78e15c3b-bb9c-465a-a0b0-ef53a9de0937"
-        },
-        {
-          "titulo": "EL HELADERO: DULCE SABOR A MUERTE",
-          "horarios": [
-            {
-              "horario": "13:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "ead810e3-c563-4be8-b8de-d777745e1b1b"
-        },
-        {
-          "titulo": "ESTACION ZOMBIE (RE)",
-          "horarios": [
-            {
-              "horario": "16:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "64a891ec-827f-4570-bbf9-d478799b526c"
-        },
-        {
-          "titulo": "SENSATEZ Y SENTIMIENTO",
-          "horarios": [
-            {
-              "horario": "18:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:35",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "8174c3dc-df56-4e01-9487-ab2c1dc08755"
-        },
-        {
-          "titulo": "WILDWOOD: EL BOSQUE SALVAJE",
-          "horarios": [
-            {
-              "horario": "13:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
             {
               "horario": "18:30",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "21:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "8748a0c8-5398-4e98-a477-812886089ac4"
-        },
-        {
-          "titulo": "CLAYFACE",
-          "horarios": [
-            {
-              "horario": "17:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "10971a95-b0cf-445d-b510-ebca382a5941"
-        },
-        {
-          "titulo": "GRIN: EL JUEGO DE LA OUIJA",
-          "horarios": [
-            {
-              "horario": "17:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "3faf2b97-7049-4409-909c-de3ff7c1d165"
-        },
-        {
-          "titulo": "LA CAIDA DE LA BALLENA",
-          "horarios": [
-            {
-              "horario": "13:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "3629c5b8-6480-4a3e-a288-91b266275a24"
-        },
-        {
-          "titulo": "LA LEYENDA DEL TEMPLO DE ORO",
-          "horarios": [
-            {
-              "horario": "13:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "0a8304a7-4259-4c3f-8ebe-db8143dc71e9"
-        },
-        {
-          "titulo": "LOS OTROS",
-          "horarios": [
-            {
-              "horario": "13:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "20c435d0-beb7-4e0e-b4dd-98877d28a633"
-        },
-        {
-          "titulo": "STREET FIGHTER: LA PELICULA",
-          "horarios": [
-            {
-              "horario": "13:40",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "16:20",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "19:00",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "21:40",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            }
-          ],
-          "id": "847a8a53-7976-468d-bc35-b59f64f995d9"
-        },
-        {
-          "titulo": "TERROR EN EL AMAZONAS: BOIUNA",
-          "horarios": [
-            {
-              "horario": "13:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "0f1aba11-d6dd-4ca4-a1ea-5dc2bd850792"
-        }
-      ],
-      "ciudad": "Santa Cruz Av. Brasil"
-    },
-    {
-      "peliculas": [
-        {
-          "titulo": "BLUE LOCK",
-          "horarios": [
-            {
-              "horario": "12:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "78e15c3b-bb9c-465a-a0b0-ef53a9de0937"
-        },
-        {
-          "titulo": "EL HELADERO: DULCE SABOR A MUERTE",
-          "horarios": [
-            {
-              "horario": "13:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:55",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:05",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:25",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "ead810e3-c563-4be8-b8de-d777745e1b1b"
-        },
-        {
-          "titulo": "ESTACION ZOMBIE (RE)",
-          "horarios": [
-            {
-              "horario": "15:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "64a891ec-827f-4570-bbf9-d478799b526c"
-        },
-        {
-          "titulo": "SENSATEZ Y SENTIMIENTO",
-          "horarios": [
-            {
-              "horario": "15:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:05",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "8174c3dc-df56-4e01-9487-ab2c1dc08755"
-        },
-        {
-          "titulo": "WILDWOOD: EL BOSQUE SALVAJE",
-          "horarios": [
-            {
-              "horario": "10:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:25",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "11:15",
-              "idioma": "DOB",
-              "formato": "4D E-Motion 2D"
-            },
-            {
-              "horario": "14:10",
-              "idioma": "DOB",
-              "formato": "4D E-Motion 2D"
-            },
-            {
-              "horario": "17:05",
-              "idioma": "DOB",
-              "formato": "4D E-Motion 2D"
-            }
-          ],
-          "id": "8748a0c8-5398-4e98-a477-812886089ac4"
-        },
-        {
-          "titulo": "CLAYFACE",
-          "horarios": [
-            {
-              "horario": "10:30",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "13:00",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "15:30",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "18:00",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            },
-            {
-              "horario": "20:30",
-              "idioma": "DOB",
-              "formato": "2D CXC Atmos"
-            }
-          ],
-          "id": "10971a95-b0cf-445d-b510-ebca382a5941"
-        },
-        {
-          "titulo": "GRIN: EL JUEGO DE LA OUIJA",
-          "horarios": [
-            {
-              "horario": "16:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:25",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:35",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "3faf2b97-7049-4409-909c-de3ff7c1d165"
-        },
-        {
-          "titulo": "LA CAIDA DE LA BALLENA",
-          "horarios": [
-            {
-              "horario": "12:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "3629c5b8-6480-4a3e-a288-91b266275a24"
-        },
-        {
-          "titulo": "LA LEYENDA DEL TEMPLO DE ORO",
-          "horarios": [
-            {
-              "horario": "13:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "0a8304a7-4259-4c3f-8ebe-db8143dc71e9"
-        },
-        {
-          "titulo": "RESIDENT EVIL: NOCHE CERO",
-          "horarios": [
-            {
-              "horario": "11:30",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "13:45",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "16:00",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "18:15",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "20:30",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "22:45",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "4D E-Motion 2D"
-            },
-            {
-              "horario": "22:15",
-              "idioma": "DOB",
-              "formato": "4D E-Motion 2D"
-            }
-          ],
-          "id": "ede0f53c-40e3-474f-a8f9-43eee1b868ef"
-        },
-        {
-          "titulo": "STREET FIGHTER: LA PELICULA",
-          "horarios": [
-            {
-              "horario": "13:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "847a8a53-7976-468d-bc35-b59f64f995d9"
-        },
-        {
-          "titulo": "TERROR EN EL AMAZONAS: BOIUNA",
-          "horarios": [
-            {
-              "horario": "13:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "0f1aba11-d6dd-4ca4-a1ea-5dc2bd850792"
-        }
-      ],
-      "ciudad": "Cochabamba"
-    },
-    {
-      "peliculas": [
-        {
-          "titulo": "BLUE LOCK",
-          "horarios": [
-            {
-              "horario": "11:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "78e15c3b-bb9c-465a-a0b0-ef53a9de0937"
-        },
-        {
-          "titulo": "EL HELADERO: DULCE SABOR A MUERTE",
-          "horarios": [
-            {
-              "horario": "11:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "12:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "ead810e3-c563-4be8-b8de-d777745e1b1b"
-        },
-        {
-          "titulo": "ESTACION ZOMBIE (RE)",
-          "horarios": [
-            {
-              "horario": "14:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "64a891ec-827f-4570-bbf9-d478799b526c"
-        },
-        {
-          "titulo": "SENSATEZ Y SENTIMIENTO",
-          "horarios": [
-            {
-              "horario": "11:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:35",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "8174c3dc-df56-4e01-9487-ab2c1dc08755"
-        },
-        {
-          "titulo": "WILDWOOD: EL BOSQUE SALVAJE",
-          "horarios": [
-            {
-              "horario": "11:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:55",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:45",
+              "horario": "20:40",
               "idioma": "DOB",
               "formato": "2D"
             },
@@ -1206,140 +21,10 @@
               "formato": "2D"
             }
           ],
-          "id": "8748a0c8-5398-4e98-a477-812886089ac4"
+          "id": "f84d8160-7dda-400b-b6d4-7b60649d796c"
         },
         {
-          "titulo": "CARS (20 ANIVERSARIO)",
-          "horarios": [
-            {
-              "horario": "11:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:25",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:05",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "085b227c-8969-43dd-b877-ff185d828498"
-        },
-        {
-          "titulo": "CLAYFACE",
-          "horarios": [
-            {
-              "horario": "11:30",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "14:00",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "16:30",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "19:00",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            },
-            {
-              "horario": "21:30",
-              "idioma": "DOB",
-              "formato": "2D Atmos"
-            }
-          ],
-          "id": "10971a95-b0cf-445d-b510-ebca382a5941"
-        },
-        {
-          "titulo": "EL PODER DE LA RED",
-          "horarios": [
-            {
-              "horario": "19:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "da9ea41a-1e41-44cf-821d-88140e83403a"
-        },
-        {
-          "titulo": "EN EL CORAZON DE LA BESTIA",
-          "horarios": [
-            {
-              "horario": "12:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "9115ed95-30f0-4d6c-9396-68eb25abcd4f"
-        },
-        {
-          "titulo": "LA CAIDA DE LA BALLENA",
-          "horarios": [
-            {
-              "horario": "12:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "3629c5b8-6480-4a3e-a288-91b266275a24"
-        },
-        {
-          "titulo": "LA LEYENDA DEL TEMPLO DE ORO",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
             {
               "horario": "11:00",
@@ -1347,506 +32,155 @@
               "formato": "2D"
             },
             {
-              "horario": "13:50",
+              "horario": "13:35",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "16:40",
+              "horario": "16:10",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "19:30",
+              "horario": "18:45",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "22:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "0a8304a7-4259-4c3f-8ebe-db8143dc71e9"
-        },
-        {
-          "titulo": "RESIDENT EVIL: NOCHE CERO",
-          "horarios": [
-            {
-              "horario": "11:00",
+              "horario": "21:20",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "13:15",
+              "horario": "13:05",
               "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:15",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "ede0f53c-40e3-474f-a8f9-43eee1b868ef"
-        },
-        {
-          "titulo": "STREET FIGHTER: LA PELICULA",
-          "horarios": [
-            {
-              "horario": "11:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "847a8a53-7976-468d-bc35-b59f64f995d9"
-        },
-        {
-          "titulo": "TERROR EN EL AMAZONAS: BOIUNA",
-          "horarios": [
-            {
-              "horario": "11:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "0f1aba11-d6dd-4ca4-a1ea-5dc2bd850792"
-        }
-      ],
-      "ciudad": "La Paz"
-    },
-    {
-      "peliculas": [
-        {
-          "titulo": "EL HELADERO: DULCE SABOR A MUERTE",
-          "horarios": [
-            {
-              "horario": "11:30",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:40",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:50",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:00",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:10",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:20",
-              "idioma": "SUBT",
-              "formato": "2D"
-            }
-          ],
-          "id": "ead810e3-c563-4be8-b8de-d777745e1b1b"
-        },
-        {
-          "titulo": "SENSATEZ Y SENTIMIENTO",
-          "horarios": [
-            {
-              "horario": "13:30",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:25",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:20",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:15",
-              "idioma": "SUBT",
-              "formato": "2D"
-            }
-          ],
-          "id": "8174c3dc-df56-4e01-9487-ab2c1dc08755"
-        },
-        {
-          "titulo": "WILDWOOD: EL BOSQUE SALVAJE",
-          "horarios": [
-            {
-              "horario": "11:00",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:55",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:50",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:45",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:40",
-              "idioma": "SUBT",
-              "formato": "2D"
-            }
-          ],
-          "id": "8748a0c8-5398-4e98-a477-812886089ac4"
-        },
-        {
-          "titulo": "CARS (20 ANIVERSARIO)",
-          "horarios": [
-            {
-              "horario": "11:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "085b227c-8969-43dd-b877-ff185d828498"
-        },
-        {
-          "titulo": "CLAYFACE",
-          "horarios": [
-            {
-              "horario": "12:30",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:00",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:30",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "SUBT",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:30",
-              "idioma": "SUBT",
-              "formato": "2D"
-            }
-          ],
-          "id": "10971a95-b0cf-445d-b510-ebca382a5941"
-        }
-      ],
-      "ciudad": "La Paz VIP"
-    },
-    {
-      "peliculas": [
-        {
-          "titulo": "BLUE LOCK",
-          "horarios": [
-            {
-              "horario": "12:50",
-              "idioma": "DOB",
-              "formato": "2D"
+              "formato": "3D Atmos"
             },
             {
               "horario": "15:40",
               "idioma": "DOB",
-              "formato": "2D"
+              "formato": "3D Atmos"
             },
             {
-              "horario": "18:30",
+              "horario": "18:15",
               "idioma": "DOB",
-              "formato": "2D"
+              "formato": "3D Atmos"
             },
             {
-              "horario": "21:20",
+              "horario": "20:50",
               "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "78e15c3b-bb9c-465a-a0b0-ef53a9de0937"
-        },
-        {
-          "titulo": "EL HELADERO: DULCE SABOR A MUERTE",
-          "horarios": [
-            {
-              "horario": "12:00",
-              "idioma": "DOB",
-              "formato": "2D"
+              "formato": "3D Atmos"
             },
             {
-              "horario": "14:00",
+              "horario": "11:15",
               "idioma": "DOB",
-              "formato": "2D"
+              "formato": "4D E-Motion 3D"
             },
             {
-              "horario": "16:00",
+              "horario": "13:50",
               "idioma": "DOB",
-              "formato": "2D"
+              "formato": "4D E-Motion 3D"
             },
             {
-              "horario": "18:00",
+              "horario": "16:25",
               "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "ead810e3-c563-4be8-b8de-d777745e1b1b"
-        },
-        {
-          "titulo": "ESTACION ZOMBIE (RE)",
-          "horarios": [
-            {
-              "horario": "14:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "64a891ec-827f-4570-bbf9-d478799b526c"
-        },
-        {
-          "titulo": "SENSATEZ Y SENTIMIENTO",
-          "horarios": [
-            {
-              "horario": "15:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:35",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "8174c3dc-df56-4e01-9487-ab2c1dc08755"
-        },
-        {
-          "titulo": "WILDWOOD: EL BOSQUE SALVAJE",
-          "horarios": [
-            {
-              "horario": "12:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:45",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:35",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "8748a0c8-5398-4e98-a477-812886089ac4"
-        },
-        {
-          "titulo": "AVENGERS ENDGAME BONUS",
-          "horarios": [
-            {
-              "horario": "12:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "a2b7761b-2ada-4fd5-8eeb-6825110bab71"
-        },
-        {
-          "titulo": "CLAYFACE",
-          "horarios": [
-            {
-              "horario": "12:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "10971a95-b0cf-445d-b510-ebca382a5941"
-        },
-        {
-          "titulo": "GRIN: EL JUEGO DE LA OUIJA",
-          "horarios": [
-            {
-              "horario": "16:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "3faf2b97-7049-4409-909c-de3ff7c1d165"
-        },
-        {
-          "titulo": "GUARDIANES DEL MUSEO 2: LOS TESOROS DE EGIPTO",
-          "horarios": [
-            {
-              "horario": "12:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "d26454de-7f6e-4f07-850d-162b1fc4b3e0"
-        },
-        {
-          "titulo": "LA CAIDA DE LA BALLENA",
-          "horarios": [
-            {
-              "horario": "12:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:40",
-              "idioma": "DOB",
-              "formato": "2D"
+              "formato": "4D E-Motion 3D"
             },
             {
               "horario": "19:00",
               "idioma": "DOB",
+              "formato": "4D E-Motion 3D"
+            },
+            {
+              "horario": "11:30",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "14:05",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "16:40",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "19:15",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "21:50",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            }
+          ],
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
+        },
+        {
+          "titulo": "LA CAJA DEL DEMONIO",
+          "horarios": [
+            {
+              "horario": "15:00",
+              "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "21:20",
+              "horario": "17:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
               "idioma": "DOB",
               "formato": "2D"
             }
           ],
-          "id": "3629c5b8-6480-4a3e-a288-91b266275a24"
+          "id": "549f28f7-8ede-417e-bdec-d8bd54170778"
         },
         {
-          "titulo": "LA LEYENDA DEL TEMPLO DE ORO",
+          "titulo": "LA NUEVA FOCKER",
           "horarios": [
             {
-              "horario": "16:00",
+              "horario": "12:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea"
+        },
+        {
+          "titulo": "PORA: LA MALDICION",
+          "horarios": [
+            {
+              "horario": "17:00",
               "idioma": "DOB",
               "formato": "2D"
             },
@@ -1856,31 +190,114 @@
               "formato": "2D"
             },
             {
-              "horario": "21:40",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "0a8304a7-4259-4c3f-8ebe-db8143dc71e9"
-        },
-        {
-          "titulo": "RESIDENT EVIL: NOCHE CERO",
-          "horarios": [
-            {
-              "horario": "12:05",
+              "horario": "20:40",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "13:30",
+              "horario": "22:30",
               "idioma": "DOB",
               "formato": "2D"
             }
           ],
-          "id": "ede0f53c-40e3-474f-a8f9-43eee1b868ef"
+          "id": "f839b5b2-0cdf-4c99-834c-cf797ec0cd98"
         },
         {
-          "titulo": "STREET FIGHTER: LA PELICULA",
+          "titulo": "COMO ROBAR UN BANCO",
+          "horarios": [
+            {
+              "horario": "12:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:15",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "ef80e015-df1a-41ef-91a3-cb042e512a1d"
+        },
+        {
+          "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
+          "horarios": [
+            {
+              "horario": "10:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "cb350d8c-fd61-41c9-8bd6-7befa596706e"
+        },
+        {
+          "titulo": "EL GATO CON SOMBRERO",
+          "horarios": [
+            {
+              "horario": "11:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1"
+        },
+        {
+          "titulo": "EXORCISMO EN EL TREN",
+          "horarios": [
+            {
+              "horario": "18:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:15",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "a53096c2-8ea7-4791-8b4a-a1a7cbacf343"
+        },
+        {
+          "titulo": "GODZILLA MINUS ZERO",
           "horarios": [
             {
               "horario": "12:00",
@@ -1888,7 +305,69 @@
               "formato": "2D"
             },
             {
-              "horario": "14:30",
+              "horario": "15:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "7447037f-b1de-48d9-a689-2ce3b2463687"
+        },
+        {
+          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+          "horarios": [
+            {
+              "horario": "11:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:35",
+              "idioma": "DOB",
+              "formato": "4D E-Motion 2D"
+            }
+          ],
+          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f"
+        },
+        {
+          "titulo": "SHREK (25 ANIVERSARIO)",
+          "horarios": [
+            {
+              "horario": "10:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:50",
               "idioma": "DOB",
               "formato": "2D"
             },
@@ -1898,122 +377,158 @@
               "formato": "2D"
             },
             {
-              "horario": "19:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:00",
+              "horario": "19:10",
               "idioma": "DOB",
               "formato": "2D"
             }
           ],
-          "id": "847a8a53-7976-468d-bc35-b59f64f995d9"
-        }
-      ],
-      "ciudad": "Tarija"
-    },
-    {
-      "peliculas": [
-        {
-          "titulo": "BLUE LOCK",
-          "horarios": [
-            {
-              "horario": "12:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:10",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "78e15c3b-bb9c-465a-a0b0-ef53a9de0937"
+          "id": "99fd5a90-5dc5-4c25-9bb9-75e5278703f6"
         },
         {
-          "titulo": "EL HELADERO: DULCE SABOR A MUERTE",
+          "titulo": "WILDWOOD: EL BOSQUE SALVAJE",
           "horarios": [
             {
-              "horario": "12:00",
+              "horario": "10:45",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "14:00",
+              "horario": "11:10",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "16:00",
+              "horario": "12:05",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "18:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:00",
+              "horario": "14:05",
               "idioma": "DOB",
               "formato": "2D"
             }
           ],
-          "id": "ead810e3-c563-4be8-b8de-d777745e1b1b"
+          "id": "8748a0c8-5398-4e98-a477-812886089ac4"
         },
         {
-          "titulo": "ESTACION ZOMBIE (RE)",
+          "titulo": "YO SOY ROCKY",
           "horarios": [
+            {
+              "horario": "13:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
             {
               "horario": "19:20",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "21:50",
+              "horario": "22:10",
               "idioma": "DOB",
               "formato": "2D"
             }
           ],
-          "id": "64a891ec-827f-4570-bbf9-d478799b526c"
-        },
+          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6"
+        }
+      ],
+      "ciudad": "Santa Cruz Av. Trompillo"
+    },
+    {
+      "peliculas": [
         {
-          "titulo": "SENSATEZ Y SENTIMIENTO",
+          "titulo": "EL VIENTRE DEL DIABLO",
           "horarios": [
             {
-              "horario": "20:50",
+              "horario": "21:00",
               "idioma": "DOB",
               "formato": "2D"
             }
           ],
-          "id": "8174c3dc-df56-4e01-9487-ab2c1dc08755"
+          "id": "f84d8160-7dda-400b-b6d4-7b60649d796c"
         },
         {
-          "titulo": "WILDWOOD: EL BOSQUE SALVAJE",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
             {
-              "horario": "12:00",
+              "horario": "13:50",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "16:25",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "19:00",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "21:35",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "13:00",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "15:25",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "18:00",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "20:35",
+              "idioma": "DOB",
+              "formato": "3D"
+            }
+          ],
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
+        },
+        {
+          "titulo": "LA CAJA DEL DEMONIO",
+          "horarios": [
+            {
+              "horario": "17:00",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "14:45",
+              "horario": "19:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "549f28f7-8ede-417e-bdec-d8bd54170778"
+        },
+        {
+          "titulo": "LA NUEVA FOCKER",
+          "horarios": [
+            {
+              "horario": "13:00",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "17:35",
+              "horario": "15:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:00",
               "idioma": "DOB",
               "formato": "2D"
             },
@@ -2023,10 +538,1124 @@
               "formato": "2D"
             }
           ],
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea"
+        },
+        {
+          "titulo": "PORA: LA MALDICION",
+          "horarios": [
+            {
+              "horario": "18:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "f839b5b2-0cdf-4c99-834c-cf797ec0cd98"
+        },
+        {
+          "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
+          "horarios": [
+            {
+              "horario": "13:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "cb350d8c-fd61-41c9-8bd6-7befa596706e"
+        },
+        {
+          "titulo": "EL GATO CON SOMBRERO",
+          "horarios": [
+            {
+              "horario": "13:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1"
+        },
+        {
+          "titulo": "GODZILLA MINUS ZERO",
+          "horarios": [
+            {
+              "horario": "15:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "7447037f-b1de-48d9-a689-2ce3b2463687"
+        },
+        {
+          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+          "horarios": [
+            {
+              "horario": "13:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f"
+        },
+        {
+          "titulo": "SHREK (25 ANIVERSARIO)",
+          "horarios": [
+            {
+              "horario": "13:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "99fd5a90-5dc5-4c25-9bb9-75e5278703f6"
+        },
+        {
+          "titulo": "WILDWOOD: EL BOSQUE SALVAJE",
+          "horarios": [
+            {
+              "horario": "13:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
           "id": "8748a0c8-5398-4e98-a477-812886089ac4"
         },
         {
-          "titulo": "CLAYFACE",
+          "titulo": "YO SOY ROCKY",
+          "horarios": [
+            {
+              "horario": "21:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6"
+        }
+      ],
+      "ciudad": "Santa Cruz Av. Brasil"
+    },
+    {
+      "peliculas": [
+        {
+          "titulo": "EL VIENTRE DEL DIABLO",
+          "horarios": [
+            {
+              "horario": "21:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "f84d8160-7dda-400b-b6d4-7b60649d796c"
+        },
+        {
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [
+            {
+              "horario": "10:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "11:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:25",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "10:00",
+              "idioma": "DOB",
+              "formato": "4D E-Motion 3D"
+            },
+            {
+              "horario": "12:25",
+              "idioma": "DOB",
+              "formato": "4D E-Motion 3D"
+            },
+            {
+              "horario": "11:30",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "14:05",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "16:40",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "19:15",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "21:50",
+              "idioma": "DOB",
+              "formato": "2D CXC Atmos"
+            },
+            {
+              "horario": "13:05",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "18:15",
+              "idioma": "DOB",
+              "formato": "3D"
+            }
+          ],
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
+        },
+        {
+          "titulo": "LA CAJA DEL DEMONIO",
+          "horarios": [
+            {
+              "horario": "17:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "549f28f7-8ede-417e-bdec-d8bd54170778"
+        },
+        {
+          "titulo": "LA NUEVA FOCKER",
+          "horarios": [
+            {
+              "horario": "12:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea"
+        },
+        {
+          "titulo": "PORA: LA MALDICION",
+          "horarios": [
+            {
+              "horario": "17:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "f839b5b2-0cdf-4c99-834c-cf797ec0cd98"
+        },
+        {
+          "titulo": "COMO ROBAR UN BANCO",
+          "horarios": [
+            {
+              "horario": "11:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:45",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "ef80e015-df1a-41ef-91a3-cb042e512a1d"
+        },
+        {
+          "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
+          "horarios": [
+            {
+              "horario": "12:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "cb350d8c-fd61-41c9-8bd6-7befa596706e"
+        },
+        {
+          "titulo": "EL GATO CON SOMBRERO",
+          "horarios": [
+            {
+              "horario": "10:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1"
+        },
+        {
+          "titulo": "GODZILLA MINUS ZERO",
+          "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "7447037f-b1de-48d9-a689-2ce3b2463687"
+        },
+        {
+          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+          "horarios": [
+            {
+              "horario": "10:30",
+              "idioma": "DOB",
+              "formato": "2D Atmos"
+            },
+            {
+              "horario": "13:50",
+              "idioma": "DOB",
+              "formato": "2D Atmos"
+            },
+            {
+              "horario": "17:10",
+              "idioma": "DOB",
+              "formato": "2D Atmos"
+            },
+            {
+              "horario": "20:30",
+              "idioma": "DOB",
+              "formato": "2D Atmos"
+            },
+            {
+              "horario": "14:55",
+              "idioma": "DOB",
+              "formato": "4D E-Motion 2D"
+            },
+            {
+              "horario": "18:15",
+              "idioma": "DOB",
+              "formato": "4D E-Motion 2D"
+            },
+            {
+              "horario": "21:35",
+              "idioma": "DOB",
+              "formato": "4D E-Motion 2D"
+            }
+          ],
+          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f"
+        },
+        {
+          "titulo": "YO SOY ROCKY",
+          "horarios": [
+            {
+              "horario": "16:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6"
+        }
+      ],
+      "ciudad": "Cochabamba"
+    },
+    {
+      "peliculas": [
+        {
+          "titulo": "EL VIENTRE DEL DIABLO",
+          "horarios": [
+            {
+              "horario": "17:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:35",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "f84d8160-7dda-400b-b6d4-7b60649d796c"
+        },
+        {
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [
+            {
+              "horario": "11:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "11:45",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:25",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:35",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:35",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:55",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:45",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:05",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "11:15",
+              "idioma": "DOB",
+              "formato": "3D Atmos"
+            },
+            {
+              "horario": "13:50",
+              "idioma": "DOB",
+              "formato": "3D Atmos"
+            },
+            {
+              "horario": "16:25",
+              "idioma": "DOB",
+              "formato": "3D Atmos"
+            },
+            {
+              "horario": "19:00",
+              "idioma": "DOB",
+              "formato": "3D Atmos"
+            },
+            {
+              "horario": "21:35",
+              "idioma": "DOB",
+              "formato": "3D Atmos"
+            }
+          ],
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
+        },
+        {
+          "titulo": "LA CAJA DEL DEMONIO",
+          "horarios": [
+            {
+              "horario": "15:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "549f28f7-8ede-417e-bdec-d8bd54170778"
+        },
+        {
+          "titulo": "LA NUEVA FOCKER",
+          "horarios": [
+            {
+              "horario": "12:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea"
+        },
+        {
+          "titulo": "PORA: LA MALDICION",
+          "horarios": [
+            {
+              "horario": "17:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "f839b5b2-0cdf-4c99-834c-cf797ec0cd98"
+        },
+        {
+          "titulo": "COMO ROBAR UN BANCO",
+          "horarios": [
+            {
+              "horario": "22:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "ef80e015-df1a-41ef-91a3-cb042e512a1d"
+        },
+        {
+          "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
+          "horarios": [
+            {
+              "horario": "11:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "cb350d8c-fd61-41c9-8bd6-7befa596706e"
+        },
+        {
+          "titulo": "EL CORAZON DE LA BESTIA",
+          "horarios": [
+            {
+              "horario": "12:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "5d75480a-473e-4425-961b-4861476b40a0"
+        },
+        {
+          "titulo": "EL GATO CON SOMBRERO",
+          "horarios": [
+            {
+              "horario": "11:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1"
+        },
+        {
+          "titulo": "GODZILLA MINUS ZERO",
+          "horarios": [
+            {
+              "horario": "11:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "7447037f-b1de-48d9-a689-2ce3b2463687"
+        },
+        {
+          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+          "horarios": [
+            {
+              "horario": "11:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "11:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f"
+        },
+        {
+          "titulo": "YO SOY ROCKY",
+          "horarios": [
+            {
+              "horario": "11:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6"
+        }
+      ],
+      "ciudad": "La Paz"
+    },
+    {
+      "peliculas": [
+        {
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [
+            {
+              "horario": "11:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:35",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:45",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "11:15",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "13:50",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "16:25",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "19:00",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "21:35",
+              "idioma": "DOB",
+              "formato": "3D"
+            }
+          ],
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
+        },
+        {
+          "titulo": "LA NUEVA FOCKER",
+          "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "SUBT",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:30",
+              "idioma": "SUBT",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:00",
+              "idioma": "SUBT",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "SUBT",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "SUBT",
+              "formato": "2D"
+            }
+          ],
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea"
+        },
+        {
+          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+          "horarios": [
+            {
+              "horario": "11:20",
+              "idioma": "SUBT",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:40",
+              "idioma": "SUBT",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:00",
+              "idioma": "SUBT",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:20",
+              "idioma": "SUBT",
+              "formato": "2D"
+            }
+          ],
+          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f"
+        }
+      ],
+      "ciudad": "La Paz VIP"
+    },
+    {
+      "peliculas": [
+        {
+          "titulo": "EL VIENTRE DEL DIABLO",
+          "horarios": [
+            {
+              "horario": "19:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "f84d8160-7dda-400b-b6d4-7b60649d796c"
+        },
+        {
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [
+            {
+              "horario": "12:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:05",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:15",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:00",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "14:35",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "17:10",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "19:45",
+              "idioma": "DOB",
+              "formato": "3D"
+            }
+          ],
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
+        },
+        {
+          "titulo": "LA CAJA DEL DEMONIO",
+          "horarios": [
+            {
+              "horario": "14:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "549f28f7-8ede-417e-bdec-d8bd54170778"
+        },
+        {
+          "titulo": "LA NUEVA FOCKER",
+          "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea"
+        },
+        {
+          "titulo": "PORA: LA MALDICION",
+          "horarios": [
+            {
+              "horario": "17:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "f839b5b2-0cdf-4c99-834c-cf797ec0cd98"
+        },
+        {
+          "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
           "horarios": [
             {
               "horario": "12:00",
@@ -2044,63 +1673,36 @@
               "formato": "2D"
             }
           ],
-          "id": "10971a95-b0cf-445d-b510-ebca382a5941"
+          "id": "cb350d8c-fd61-41c9-8bd6-7befa596706e"
         },
         {
-          "titulo": "GRIN: EL JUEGO DE LA OUIJA",
+          "titulo": "EL GATO CON SOMBRERO",
           "horarios": [
             {
-              "horario": "19:00",
+              "horario": "12:30",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "21:05",
+              "horario": "15:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:30",
               "idioma": "DOB",
               "formato": "2D"
             }
           ],
-          "id": "3faf2b97-7049-4409-909c-de3ff7c1d165"
+          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1"
         },
         {
-          "titulo": "LA CAIDA DE LA BALLENA",
-          "horarios": [
-            {
-              "horario": "19:30",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "3629c5b8-6480-4a3e-a288-91b266275a24"
-        },
-        {
-          "titulo": "STREET FIGHTER: LA PELICULA",
-          "horarios": [
-            {
-              "horario": "11:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:20",
-              "idioma": "DOB",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:50",
-              "idioma": "DOB",
-              "formato": "2D"
-            }
-          ],
-          "id": "847a8a53-7976-468d-bc35-b59f64f995d9"
-        },
-        {
-          "titulo": "TERROR EN EL AMAZONAS: BOIUNA",
+          "titulo": "GODZILLA MINUS ZERO",
           "horarios": [
             {
               "horario": "12:00",
@@ -2108,22 +1710,293 @@
               "formato": "2D"
             },
             {
-              "horario": "14:20",
+              "horario": "15:00",
               "idioma": "DOB",
               "formato": "2D"
             },
             {
-              "horario": "16:40",
+              "horario": "18:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:00",
               "idioma": "DOB",
               "formato": "2D"
             }
           ],
-          "id": "0f1aba11-d6dd-4ca4-a1ea-5dc2bd850792"
+          "id": "7447037f-b1de-48d9-a689-2ce3b2463687"
+        },
+        {
+          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+          "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f"
+        },
+        {
+          "titulo": "MASHA Y LOS OSOS",
+          "horarios": [
+            {
+              "horario": "12:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "b7de67bc-20af-4a8d-aaed-26c416f93f38"
+        },
+        {
+          "titulo": "YO SOY ROCKY",
+          "horarios": [
+            {
+              "horario": "13:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6"
+        }
+      ],
+      "ciudad": "Tarija"
+    },
+    {
+      "peliculas": [
+        {
+          "titulo": "EL VIENTRE DEL DIABLO",
+          "horarios": [
+            {
+              "horario": "22:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "f84d8160-7dda-400b-b6d4-7b60649d796c"
+        },
+        {
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [
+            {
+              "horario": "12:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:05",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:15",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:00",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "14:25",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "17:00",
+              "idioma": "DOB",
+              "formato": "3D"
+            },
+            {
+              "horario": "19:35",
+              "idioma": "DOB",
+              "formato": "3D"
+            }
+          ],
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
+        },
+        {
+          "titulo": "LA CAJA DEL DEMONIO",
+          "horarios": [
+            {
+              "horario": "19:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "549f28f7-8ede-417e-bdec-d8bd54170778"
+        },
+        {
+          "titulo": "LA NUEVA FOCKER",
+          "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea"
+        },
+        {
+          "titulo": "PORA: LA MALDICION",
+          "horarios": [
+            {
+              "horario": "18:50",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:40",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "f839b5b2-0cdf-4c99-834c-cf797ec0cd98"
+        },
+        {
+          "titulo": "EL GATO CON SOMBRERO",
+          "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1"
+        },
+        {
+          "titulo": "GODZILLA MINUS ZERO",
+          "horarios": [
+            {
+              "horario": "13:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "7447037f-b1de-48d9-a689-2ce3b2463687"
+        },
+        {
+          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+          "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:10",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:20",
+              "idioma": "DOB",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:30",
+              "idioma": "DOB",
+              "formato": "2D"
+            }
+          ],
+          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f"
         }
       ],
       "ciudad": "Quillacollo"
     }
   ],
   "cine": "MEGA",
-  "fecha": "1/11/2026"
+  "fecha": "29/11/2026"
 }
