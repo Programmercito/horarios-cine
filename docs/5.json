@@ -4,22 +4,16 @@
       "ciudad": "Cochabamba",
       "peliculas": [
         {
-          "id": "5e71e106-c1cf-4408-8ebf-83aeaccce176",
-          "titulo": "LOS JUEGOS DEL HAMBRE",
-          "horarios": [
-            {
-              "horario": "22:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
           "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
           "titulo": "GODZILLA MINUS ZERO",
           "horarios": [
             {
               "horario": "11:00",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:25",
               "idioma": "Doblada",
               "formato": "2D"
             },
@@ -56,6 +50,11 @@
           "titulo": "EL GATO CON SOMBRERO",
           "horarios": [
             {
+              "horario": "10:00",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
               "horario": "13:20",
               "idioma": "Doblada",
               "formato": "2D"
@@ -72,11 +71,6 @@
           "titulo": "YO SOY ROCKY",
           "horarios": [
             {
-              "horario": "11:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
               "horario": "15:30",
               "idioma": "Doblada",
               "formato": "2D"
@@ -92,6 +86,11 @@
           "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
+            {
+              "horario": "22:20",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
             {
               "horario": "11:40",
               "idioma": "Doblada",
@@ -222,5 +221,5 @@
     }
   ],
   "cine": "SKYBOX",
-  "fecha": "1/12/2026"
+  "fecha": "2/12/2026"
 }
