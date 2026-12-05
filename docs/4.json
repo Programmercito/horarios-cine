@@ -182,7 +182,17 @@
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "20:20"
+              "horario": "20:30"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "11:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "13:50"
             }
           ],
           "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
@@ -197,17 +207,6 @@
             }
           ],
           "id": "f42b331c-7c7c-4172-a338-3ee8c1978617"
-        },
-        {
-          "titulo": "SIMÓN EL GATO TESTARUDO",
-          "horarios": [
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "18:00"
-            }
-          ],
-          "id": "47fdfc92-9654-4c8b-86fa-9f62cb6cf1c2"
         },
         {
           "titulo": "RATONCITOS EN APUROS",
@@ -290,10 +289,21 @@
             }
           ],
           "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea"
+        },
+        {
+          "titulo": "EBENEZER",
+          "horarios": [
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "21:10"
+            }
+          ],
+          "id": "3bd846ce-4aa1-48fa-9d16-c8147e96e5f4"
         }
       ]
     }
   ],
   "cine": "CINEMARK",
-  "fecha": "4/12/2026"
+  "fecha": "5/12/2026"
 }
