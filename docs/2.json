@@ -8,6 +8,11 @@
           "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
             {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D - 2D KRONOS"
+            },
+            {
               "horario": "14:10",
               "idioma": "Español",
               "formato": "2D - 2D KRONOS"
@@ -38,6 +43,11 @@
           "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D - 2D KRONOS"
+            },
             {
               "horario": "15:00",
               "idioma": "Español",
@@ -92,41 +102,14 @@
           ]
         },
         {
-          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1",
-          "titulo": "EL GATO CON SOMBRERO",
-          "horarios": [
-            {
-              "horario": "15:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:20",
-              "idioma": "Español",
-              "formato": "3D"
-            }
-          ]
-        },
-        {
-          "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
-          "titulo": "UNOS RATONCITOS EN APUROS",
-          "horarios": [
-            {
-              "horario": "14:10",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:00",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
           "id": "47fdfc92-9654-4c8b-86fa-9f62cb6cf1c2",
           "titulo": "SIMÓN EL GATO TESTARUDO",
           "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "20:10",
               "idioma": "Español",
@@ -144,12 +127,59 @@
           "titulo": "EL RATÓN TERRORÍFICO",
           "horarios": [
             {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
               "horario": "19:40",
               "idioma": "Español",
               "formato": "2D"
             },
             {
               "horario": "21:50",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1",
+          "titulo": "EL GATO CON SOMBRERO",
+          "horarios": [
+            {
+              "horario": "12:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:20",
+              "idioma": "Español",
+              "formato": "3D"
+            }
+          ]
+        },
+        {
+          "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
+          "titulo": "UNOS RATONCITOS EN APUROS",
+          "horarios": [
+            {
+              "horario": "12:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:10",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:00",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -251,14 +281,19 @@
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
             {
-              "horario": "13:30",
+              "horario": "12:00",
               "idioma": "Español",
-              "formato": "2D XL"
+              "formato": "2D"
             },
             {
               "horario": "13:30",
               "idioma": "Español",
               "formato": "4D E-MOTION"
+            },
+            {
+              "horario": "13:30",
+              "idioma": "Español",
+              "formato": "2D XL"
             },
             {
               "horario": "14:00",
@@ -321,6 +356,16 @@
           "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
           "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "3D PLUS"
+            },
+            {
+              "horario": "12:45",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "13:30",
               "idioma": "Español",
@@ -395,6 +440,37 @@
           ]
         },
         {
+          "id": "2202d14d-ea32-4e4d-a5b7-5eb628b5560b",
+          "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
+          "horarios": [
+            {
+              "horario": "13:30",
+              "idioma": "Español",
+              "formato": "2D XL"
+            },
+            {
+              "horario": "16:45",
+              "idioma": "Español",
+              "formato": "4D E-MOTION"
+            },
+            {
+              "horario": "19:00",
+              "idioma": "Español",
+              "formato": "2D XL"
+            },
+            {
+              "horario": "20:30",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "21:30",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
           "id": "4301edf2-1293-472f-97fd-aa967c1bc59f",
           "titulo": "EL RATÓN TERRORÍFICO",
           "horarios": [
@@ -426,9 +502,40 @@
           ]
         },
         {
+          "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
+          "titulo": "GODZILLA MINUS ZERO",
+          "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "16:25",
+              "idioma": "Español",
+              "formato": "2D XL"
+            },
+            {
+              "horario": "20:10",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "Español",
+              "formato": "2D XL"
+            }
+          ]
+        },
+        {
           "id": "47fdfc92-9654-4c8b-86fa-9f62cb6cf1c2",
           "titulo": "SIMÓN EL GATO TESTARUDO",
           "horarios": [
+            {
+              "horario": "12:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "15:00",
               "idioma": "Español",
@@ -447,23 +554,28 @@
           ]
         },
         {
-          "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
-          "titulo": "GODZILLA MINUS ZERO",
+          "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
+          "titulo": "UNOS RATONCITOS EN APUROS",
           "horarios": [
             {
-              "horario": "16:25",
-              "idioma": "Español",
-              "formato": "2D XL"
-            },
-            {
-              "horario": "20:10",
+              "horario": "13:40",
               "idioma": "Español",
               "formato": "2D"
             },
             {
-              "horario": "22:00",
+              "horario": "15:20",
               "idioma": "Español",
-              "formato": "2D XL"
+              "formato": "2D"
+            },
+            {
+              "horario": "17:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:40",
+              "idioma": "Español",
+              "formato": "2D"
             }
           ]
         },
@@ -520,57 +632,16 @@
           ]
         },
         {
-          "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
-          "titulo": "UNOS RATONCITOS EN APUROS",
+          "id": "8c36557a-bd30-4084-ac53-6a4b9a3c3315",
+          "titulo": "ONE PIECE: DOBLE AVENTURA",
           "horarios": [
             {
-              "horario": "13:40",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:20",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:00",
-              "idioma": "Español",
-              "formato": "2D"
+              "horario": "13:00",
+              "idioma": "Japones",
+              "formato": "2D SUB"
             },
             {
               "horario": "18:40",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "2202d14d-ea32-4e4d-a5b7-5eb628b5560b",
-          "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
-          "horarios": [
-            {
-              "horario": "13:30",
-              "idioma": "Español",
-              "formato": "2D XL"
-            },
-            {
-              "horario": "16:45",
-              "idioma": "Español",
-              "formato": "4D E-MOTION"
-            },
-            {
-              "horario": "19:00",
-              "idioma": "Español",
-              "formato": "2D XL"
-            },
-            {
-              "horario": "20:30",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "21:30",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -587,17 +658,6 @@
             },
             {
               "horario": "17:50",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "8c36557a-bd30-4084-ac53-6a4b9a3c3315",
-          "titulo": "ONE PIECE: DOBLE AVENTURA",
-          "horarios": [
-            {
-              "horario": "18:40",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -640,6 +700,11 @@
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
             {
+              "horario": "12:50",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
               "horario": "15:50",
               "idioma": "Español",
               "formato": "2D PLUS"
@@ -667,6 +732,27 @@
           ]
         },
         {
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea",
+          "titulo": "LA NUEVA FOCKER",
+          "horarios": [
+            {
+              "horario": "12:10",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "17:10",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            }
+          ]
+        },
+        {
           "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
           "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
@@ -688,33 +774,6 @@
           ]
         },
         {
-          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea",
-          "titulo": "LA NUEVA FOCKER",
-          "horarios": [
-            {
-              "horario": "17:10",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            }
-          ]
-        },
-        {
-          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1",
-          "titulo": "EL GATO CON SOMBRERO",
-          "horarios": [
-            {
-              "horario": "13:20",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            }
-          ]
-        },
-        {
           "id": "2202d14d-ea32-4e4d-a5b7-5eb628b5560b",
           "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
           "horarios": [
@@ -727,6 +786,17 @@
               "horario": "22:10",
               "idioma": "Ingles",
               "formato": "2D PLUS SUB"
+            }
+          ]
+        },
+        {
+          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1",
+          "titulo": "EL GATO CON SOMBRERO",
+          "horarios": [
+            {
+              "horario": "13:20",
+              "idioma": "Español",
+              "formato": "2D PLUS"
             }
           ]
         },
@@ -761,6 +831,16 @@
           "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
+            {
+              "horario": "12:10",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:00",
+              "idioma": "Español",
+              "formato": "2D XL"
+            },
             {
               "horario": "14:20",
               "idioma": "Español",
@@ -812,6 +892,11 @@
           "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
           "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
+            {
+              "horario": "12:10",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "14:30",
               "idioma": "Español",
@@ -865,6 +950,11 @@
           "titulo": "GODZILLA MINUS ZERO",
           "horarios": [
             {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
               "horario": "17:20",
               "idioma": "Español",
               "formato": "2D"
@@ -880,6 +970,11 @@
           "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
           "titulo": "UNOS RATONCITOS EN APUROS",
           "horarios": [
+            {
+              "horario": "12:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "14:35",
               "idioma": "Español",
@@ -918,6 +1013,11 @@
           "titulo": "EL GATO CON SOMBRERO",
           "horarios": [
             {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
               "horario": "16:40",
               "idioma": "Español",
               "formato": "2D"
@@ -929,6 +1029,11 @@
           "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
           "horarios": [
             {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
               "horario": "16:30",
               "idioma": "Español",
               "formato": "2D"
@@ -939,6 +1044,11 @@
           "id": "4301edf2-1293-472f-97fd-aa967c1bc59f",
           "titulo": "EL RATÓN TERRORÍFICO",
           "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "22:20",
               "idioma": "Español",
@@ -1014,5 +1124,5 @@
     }
   ],
   "cine": "MULTICINE",
-  "fecha": "6/12/2026"
+  "fecha": "8/12/2026"
 }
