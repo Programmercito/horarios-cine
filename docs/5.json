@@ -4,6 +4,17 @@
       "ciudad": "Cochabamba",
       "peliculas": [
         {
+          "id": "5e71e106-c1cf-4408-8ebf-83aeaccce176",
+          "titulo": "LOS JUEGOS DEL HAMBRE",
+          "horarios": [
+            {
+              "horario": "21:55",
+              "idioma": "Doblada",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
           "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
           "titulo": "GODZILLA MINUS ZERO",
           "horarios": [
@@ -23,11 +34,6 @@
           "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
-            {
-              "horario": "21:55",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
             {
               "horario": "11:40",
               "idioma": "Doblada",
@@ -238,5 +244,5 @@
     }
   ],
   "cine": "SKYBOX",
-  "fecha": "8/12/2026"
+  "fecha": "9/12/2026"
 }
