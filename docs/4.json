@@ -4,37 +4,6 @@
       "ciudad": "Santa Cruz",
       "peliculas": [
         {
-          "titulo": "SPIDER-MAN: UN [NUEVO] NUEVO DÍA",
-          "horarios": [
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "11:50"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "15:00"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "18:10"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "21:20"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "19:30"
-            }
-          ],
-          "id": "a5f42d67-1fff-47c3-bc9a-66c6d9327eb8"
-        },
-        {
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
             {
@@ -55,12 +24,17 @@
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "19:00"
+              "horario": "19:10"
             },
             {
               "idioma": "Doblada",
               "formato": "2D",
               "horario": "20:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "22:20"
             },
             {
               "idioma": "Doblada",
@@ -85,22 +59,22 @@
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "11:30"
+              "horario": "11:50"
             },
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "14:40"
+              "horario": "15:00"
             },
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "17:50"
+              "horario": "18:10"
             },
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "21:00"
+              "horario": "21:20"
             },
             {
               "idioma": "Subtitulada",
@@ -126,13 +100,8 @@
           "id": "b56d6dfe-61d6-4399-a95c-17936e40790f"
         },
         {
-          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "titulo": "SPIDER-MAN: UN [NUEVO] NUEVO DÍA",
           "horarios": [
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "10:30"
-            },
             {
               "idioma": "Doblada",
               "formato": "2D",
@@ -141,105 +110,48 @@
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "13:00"
+              "horario": "14:40"
             },
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "13:50"
+              "horario": "17:50"
             },
             {
               "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "15:30"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "16:10"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "17:00"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "18:40"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "20:30"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "11:00"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "13:50"
-            }
-          ],
-          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
-        },
-        {
-          "titulo": "DUNA: PARTE 1 [2021]",
-          "horarios": [
-            {
-              "idioma": "Subtitulada",
               "formato": "2D",
               "horario": "21:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "16:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "19:30"
             }
           ],
-          "id": "f42b331c-7c7c-4172-a338-3ee8c1978617"
+          "id": "a5f42d67-1fff-47c3-bc9a-66c6d9327eb8"
         },
         {
-          "titulo": "RATONCITOS EN APUROS",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "11:40"
+              "horario": "10:50"
             },
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "13:30"
+              "horario": "11:50"
             },
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "15:20"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "17:10"
-            }
-          ],
-          "id": "813a4ef0-59bf-4919-aabc-1797a9e57888"
-        },
-        {
-          "titulo": "LA NUEVA FOCKER",
-          "horarios": [
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "11:40"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "16:20"
-            },
-            {
-              "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "12:00"
+              "horario": "13:10"
             },
             {
               "idioma": "Doblada",
@@ -249,71 +161,114 @@
             {
               "idioma": "Doblada",
               "formato": "2D",
+              "horario": "15:30"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
               "horario": "16:40"
             },
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "19:00"
+              "horario": "17:50"
             },
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "21:20"
+              "horario": "19:10"
             },
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "22:50"
+              "horario": "20:10"
             },
             {
-              "idioma": "Subtitulada",
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "11:30"
+            },
+            {
+              "idioma": "Doblada",
               "formato": "2D",
               "horario": "14:00"
-            },
-            {
-              "idioma": "Subtitulada",
-              "formato": "2D",
-              "horario": "18:40"
             }
           ],
-          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea"
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5"
         },
         {
-          "titulo": "EBENEZER",
+          "titulo": "GODZILLA MINUS ZERO/COLOR",
           "horarios": [
             {
               "idioma": "Doblada",
               "formato": "2D",
-              "horario": "21:10"
+              "horario": "21:40"
             }
           ],
-          "id": "3bd846ce-4aa1-48fa-9d16-c8147e96e5f4"
+          "id": "da206e8e-b039-4a19-971d-740952eda6a3"
         },
         {
-          "titulo": "YO SOY ROCKY",
+          "titulo": "ANIQUILACION",
           "horarios": [
             {
               "idioma": "Doblada",
-              "formato": "2D",
-              "horario": "16:40"
-            },
-            {
-              "idioma": "Subtitulada",
               "formato": "2D",
               "horario": "19:20"
             },
             {
-              "idioma": "Subtitulada",
+              "idioma": "Doblada",
               "formato": "2D",
-              "horario": "22:00"
+              "horario": "22:40"
             }
           ],
-          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6"
+          "id": "52e27326-1e5e-4034-94e9-671b745b1995"
+        },
+        {
+          "titulo": "DUNA: PARTE 2 [2024]",
+          "horarios": [
+            {
+              "idioma": "Subtitulada",
+              "formato": "2D",
+              "horario": "21:00"
+            }
+          ],
+          "id": "2c699fcf-252c-4924-8d38-799f5b994c8f"
+        },
+        {
+          "titulo": "REALMENTE AMOR [2003]",
+          "horarios": [
+            {
+              "idioma": "Subtitulada",
+              "formato": "2D",
+              "horario": "13:40"
+            },
+            {
+              "idioma": "Subtitulada",
+              "formato": "2D",
+              "horario": "19:10"
+            }
+          ],
+          "id": "94643c51-6a0b-4054-a482-e945403a2975"
+        },
+        {
+          "titulo": "RATONCITOS EN APUROS",
+          "horarios": [
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "12:00"
+            },
+            {
+              "idioma": "Doblada",
+              "formato": "2D",
+              "horario": "14:00"
+            }
+          ],
+          "id": "813a4ef0-59bf-4919-aabc-1797a9e57888"
         }
       ]
     }
   ],
   "cine": "CINEMARK",
-  "fecha": "9/12/2026"
+  "fecha": "10/12/2026"
 }
