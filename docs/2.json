@@ -1065,6 +1065,27 @@
           ]
         },
         {
+          "id": "04bc66ed-8295-4c65-a955-f132d1bd39ec",
+          "titulo": "UNA AMISTAD GIGANTE",
+          "horarios": [
+            {
+              "horario": "10:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:40",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:20",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
           "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
           "titulo": "UNOS RATONCITOS EN APUROS",
           "horarios": [
@@ -1086,16 +1107,16 @@
           ]
         },
         {
-          "id": "04bc66ed-8295-4c65-a955-f132d1bd39ec",
-          "titulo": "UNA AMISTAD GIGANTE",
+          "id": "cb350d8c-fd61-41c9-8bd6-7befa596706e",
+          "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
           "horarios": [
             {
-              "horario": "10:30",
+              "horario": "12:10",
               "idioma": "Español",
               "formato": "2D"
             },
             {
-              "horario": "12:40",
+              "horario": "14:30",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -1128,6 +1149,22 @@
             },
             {
               "horario": "19:15",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6",
+          "titulo": "YO SOY ROCKY",
+          "horarios": [
+            {
+              "horario": "16:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:50",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -1176,21 +1213,10 @@
               "formato": "2D SUB"
             }
           ]
-        },
-        {
-          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6",
-          "titulo": "YO SOY ROCKY",
-          "horarios": [
-            {
-              "horario": "21:50",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
         }
       ]
     }
   ],
   "cine": "MULTICINE",
-  "fecha": "10/12/2026"
+  "fecha": "11/12/2026"
 }
