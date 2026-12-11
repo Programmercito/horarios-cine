@@ -4,27 +4,31 @@
       "ciudad": "Cochabamba",
       "peliculas": [
         {
-          "id": "5e71e106-c1cf-4408-8ebf-83aeaccce176",
-          "titulo": "LOS JUEGOS DEL HAMBRE",
-          "horarios": [
-            {
-              "horario": "21:55",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
           "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
           "titulo": "GODZILLA MINUS ZERO",
           "horarios": [
             {
-              "horario": "19:40",
+              "horario": "11:10",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "22:10",
+              "horario": "13:40",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:10",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:40",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:10",
               "idioma": "Doblada",
               "formato": "2D"
             }
@@ -35,27 +39,37 @@
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
             {
-              "horario": "11:40",
+              "horario": "21:25",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "14:40",
+              "horario": "11:35",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "17:40",
+              "horario": "14:30",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "20:40",
+              "horario": "17:25",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "16:25",
+              "horario": "20:20",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "11:00",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:05",
               "idioma": "Doblada",
               "formato": "2D"
             }
@@ -66,59 +80,7 @@
           "titulo": "EBENEZER: LOS FANTASMAS DE LA NAVIDAD",
           "horarios": [
             {
-              "horario": "14:15",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
-          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-          "horarios": [
-            {
-              "horario": "11:30",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:35",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:40",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:45",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:50",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea",
-          "titulo": "LA NUEVA FOCKER",
-          "horarios": [
-            {
-              "horario": "11:10",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:05",
+              "horario": "13:55",
               "idioma": "Doblada",
               "formato": "2D"
             },
@@ -130,111 +92,120 @@
           ]
         },
         {
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [
+            {
+              "horario": "11:00",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:05",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:10",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:15",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:20",
+              "idioma": "Doblada",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea",
+          "titulo": "LA NUEVA FOCKER",
+          "horarios": [
+            {
+              "horario": "11:00",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:35",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:10",
+              "idioma": "Doblada",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
           "id": "430e9d19-f072-4ced-82b4-f4d86e82e204",
           "titulo": "SPIDER-MAN: UN NUEVO (NUEVO) DÍA",
           "horarios": [
             {
-              "horario": "11:00",
+              "horario": "11:10",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "13:50",
+              "horario": "14:00",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "16:40",
+              "horario": "16:50",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "19:30",
+              "horario": "19:40",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "22:20",
+              "horario": "22:30",
               "idioma": "Doblada",
               "formato": "2D"
             }
           ]
         },
         {
-          "id": "d6eb1113-5978-4335-80f1-c666ff6fabdc",
-          "titulo": "SIMON EL GATO TESTARUDO",
+          "id": "fb0427cf-3776-4048-8ecf-ccbbba1160cb",
+          "titulo": "DUNA: PARTE DOS",
           "horarios": [
             {
-              "horario": "11:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:20",
+              "horario": "21:10",
               "idioma": "Doblada",
               "formato": "2D"
             }
           ]
         },
         {
-          "id": "8c36557a-bd30-4084-ac53-6a4b9a3c3315",
-          "titulo": "ONE PIECE: DOBLE AVENTURA",
+          "id": "d78cf7a1-742e-40dd-b9d6-eae1078654fa",
+          "titulo": "ANIQUILACIÓN",
           "horarios": [
             {
-              "horario": "13:00",
+              "horario": "12:55",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "17:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "813a4ef0-59bf-4919-aabc-1797a9e57888",
-          "titulo": "RATONCITOS EN APUROS",
-          "horarios": [
-            {
-              "horario": "11:05",
+              "horario": "16:30",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "12:40",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "06145adb-5fd8-47d8-822e-a3bf0f54c521",
-          "titulo": "EL RATON TERRORIFICO",
-          "horarios": [
-            {
-              "horario": "13:10",
+              "horario": "20:05",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "17:05",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "58a3fb8c-9fdf-4794-8883-53a99ea55313",
-          "titulo": "DUNA: PARTE UNO",
-          "horarios": [
-            {
-              "horario": "21:30",
+              "horario": "21:50",
               "idioma": "Doblada",
               "formato": "2D"
             }
@@ -244,5 +215,5 @@
     }
   ],
   "cine": "SKYBOX",
-  "fecha": "9/12/2026"
+  "fecha": "11/12/2026"
 }
