@@ -8,6 +8,11 @@
           "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
           "horarios": [
             {
+              "horario": "11:30",
+              "idioma": "Español",
+              "formato": "2D - 2D KRONOS"
+            },
+            {
               "horario": "14:30",
               "idioma": "Español",
               "formato": "2D - 2D KRONOS"
@@ -39,6 +44,11 @@
           "titulo": "GODZILLA MINUS ZERO",
           "horarios": [
             {
+              "horario": "11:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
               "horario": "13:10",
               "idioma": "Español",
               "formato": "2D XL - 2D XL KRONOS"
@@ -61,35 +71,14 @@
           ]
         },
         {
-          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
-          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-          "horarios": [
-            {
-              "horario": "15:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:00",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
           "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
           "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D - 2D KRONOS"
+            },
             {
               "horario": "14:10",
               "idioma": "Español",
@@ -134,6 +123,32 @@
           ]
         },
         {
+          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
+          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+          "horarios": [
+            {
+              "horario": "15:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "18:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
           "id": "04bc66ed-8295-4c65-a955-f132d1bd39ec",
           "titulo": "UNA AMISTAD GIGANTE",
           "horarios": [
@@ -150,30 +165,14 @@
           ]
         },
         {
-          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea",
-          "titulo": "LA NUEVA FOCKER",
-          "horarios": [
-            {
-              "horario": "15:15",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:35",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
           "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
           "titulo": "UNOS RATONCITOS EN APUROS",
           "horarios": [
+            {
+              "horario": "11:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "13:10",
               "idioma": "Español",
@@ -182,16 +181,16 @@
           ]
         },
         {
-          "id": "47fdfc92-9654-4c8b-86fa-9f62cb6cf1c2",
-          "titulo": "SIMÓN EL GATO TESTARUDO",
+          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea",
+          "titulo": "LA NUEVA FOCKER",
           "horarios": [
             {
-              "horario": "13:00",
+              "horario": "19:30",
               "idioma": "Español",
               "formato": "2D"
             },
             {
-              "horario": "17:20",
+              "horario": "21:35",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -208,6 +207,17 @@
             },
             {
               "horario": "22:40",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "47fdfc92-9654-4c8b-86fa-9f62cb6cf1c2",
+          "titulo": "SIMÓN EL GATO TESTARUDO",
+          "horarios": [
+            {
+              "horario": "13:00",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -255,6 +265,11 @@
           "id": "2202d14d-ea32-4e4d-a5b7-5eb628b5560b",
           "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
           "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "13:00",
               "idioma": "Español",
@@ -316,6 +331,16 @@
           "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
+            {
+              "horario": "11:10",
+              "idioma": "Español",
+              "formato": "2D XL"
+            },
+            {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "13:30",
               "idioma": "Español",
@@ -419,6 +444,11 @@
           "titulo": "LA NUEVA FOCKER",
           "horarios": [
             {
+              "horario": "11:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
               "horario": "14:20",
               "idioma": "Español",
               "formato": "2D PLUS"
@@ -454,6 +484,11 @@
           "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6",
           "titulo": "YO SOY ROCKY",
           "horarios": [
+            {
+              "horario": "11:40",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "14:10",
               "idioma": "Español",
@@ -506,6 +541,11 @@
           "id": "cb350d8c-fd61-41c9-8bd6-7befa596706e",
           "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
           "horarios": [
+            {
+              "horario": "11:40",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "14:00",
               "idioma": "Español",
@@ -614,6 +654,17 @@
           ]
         },
         {
+          "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
+          "titulo": "UNOS RATONCITOS EN APUROS",
+          "horarios": [
+            {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
           "id": "56607263-09ed-4958-a43a-7fa998404b30",
           "titulo": "DUNE: PARTE 2",
           "horarios": [
@@ -709,6 +760,27 @@
           ]
         },
         {
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [
+            {
+              "horario": "11:10",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "16:10",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "18:30",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            }
+          ]
+        },
+        {
           "id": "2202d14d-ea32-4e4d-a5b7-5eb628b5560b",
           "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
           "horarios": [
@@ -726,22 +798,6 @@
               "horario": "22:10",
               "idioma": "Ingles",
               "formato": "2D PLUS SUB"
-            }
-          ]
-        },
-        {
-          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
-          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-          "horarios": [
-            {
-              "horario": "16:10",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "18:30",
-              "idioma": "Español",
-              "formato": "2D PLUS"
             }
           ]
         },
@@ -787,6 +843,11 @@
           "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
+            {
+              "horario": "11:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "13:00",
               "idioma": "Español",
@@ -838,6 +899,11 @@
           "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
           "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
+            {
+              "horario": "11:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
             {
               "horario": "12:50",
               "idioma": "Español",
@@ -1071,5 +1137,5 @@
     }
   ],
   "cine": "MULTICINE",
-  "fecha": "11/12/2026"
+  "fecha": "12/12/2026"
 }
