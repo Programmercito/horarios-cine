@@ -709,22 +709,6 @@
           ]
         },
         {
-          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
-          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-          "horarios": [
-            {
-              "horario": "16:10",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "18:30",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            }
-          ]
-        },
-        {
           "id": "2202d14d-ea32-4e4d-a5b7-5eb628b5560b",
           "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
           "horarios": [
@@ -742,6 +726,22 @@
               "horario": "22:10",
               "idioma": "Ingles",
               "formato": "2D PLUS SUB"
+            }
+          ]
+        },
+        {
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [
+            {
+              "horario": "16:10",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "18:30",
+              "idioma": "Español",
+              "formato": "2D PLUS"
             }
           ]
         },
@@ -1071,5 +1071,5 @@
     }
   ],
   "cine": "MULTICINE",
-  "fecha": "13/12/2026"
+  "fecha": "14/12/2026"
 }
