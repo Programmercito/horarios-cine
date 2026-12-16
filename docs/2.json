@@ -4,52 +4,118 @@
       "ciudad": "El Alto",
       "peliculas": [
         {
-          "id": "2202d14d-ea32-4e4d-a5b7-5eb628b5560b",
-          "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
+          "id": "4c0d2f5d-d262-43e4-9d64-ff6706f4d1bc",
+          "titulo": "AVENGERS- DOOMSDAY",
           "horarios": [
             {
-              "horario": "14:10",
+              "horario": "07:30",
               "idioma": "Español",
-              "formato": "2D XL - 2D XL KRONOS"
+              "formato": "3D"
             },
             {
-              "horario": "14:30",
+              "horario": "09:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "09:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "10:00",
               "idioma": "Español",
               "formato": "2D - 2D KRONOS"
             },
             {
-              "horario": "17:10",
+              "horario": "11:30",
               "idioma": "Español",
-              "formato": "2D XL - 2D XL KRONOS"
+              "formato": "2D"
             },
             {
-              "horario": "17:30",
+              "horario": "12:00",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "12:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:30",
               "idioma": "Español",
               "formato": "2D - 2D KRONOS"
             },
             {
-              "horario": "20:30",
+              "horario": "13:45",
               "idioma": "Español",
-              "formato": "2D - 2D KRONOS"
+              "formato": "3D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:15",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "18:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:10",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "23:00",
+              "idioma": "Español",
+              "formato": "2D"
             }
           ]
         },
         {
-          "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
-          "titulo": "GODZILLA MINUS ZERO",
+          "id": "05c44f09-2957-4f39-890b-fb2a568327d0",
+          "titulo": "AVENGERS- DOOMSDAY Infinity Vision",
           "horarios": [
             {
-              "horario": "15:20",
+              "horario": "07:30",
               "idioma": "Español",
-              "formato": "2D"
-            },
+              "formato": "3D XL - 3D XL KRONOS"
+            }
+          ]
+        },
+        {
+          "id": "04bc66ed-8295-4c65-a955-f132d1bd39ec",
+          "titulo": "UNA AMISTAD GIGANTE",
+          "horarios": [
             {
-              "horario": "18:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:40",
+              "horario": "09:55",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -60,45 +126,218 @@
           "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
             {
-              "horario": "14:10",
-              "idioma": "Español",
-              "formato": "2D - 2D KRONOS"
-            },
-            {
               "horario": "16:20",
               "idioma": "Español",
-              "formato": "3D - 3D KRONOS"
-            },
-            {
-              "horario": "18:40",
-              "idioma": "Español",
-              "formato": "3D - 3D KRONOS"
-            },
-            {
-              "horario": "20:50",
-              "idioma": "Español",
-              "formato": "3D - 3D KRONOS"
+              "formato": "2D"
             }
           ]
         },
         {
-          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1",
-          "titulo": "EL GATO CON SOMBRERO",
+          "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
+          "titulo": "GODZILLA MINUS ZERO",
           "horarios": [
+            {
+              "horario": "18:30",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ciudad": "La Paz - Av Arce",
+      "peliculas": [
+        {
+          "id": "4c0d2f5d-d262-43e4-9d64-ff6706f4d1bc",
+          "titulo": "AVENGERS- DOOMSDAY",
+          "horarios": [
+            {
+              "horario": "08:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "08:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "09:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "09:10",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "09:30",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "09:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "10:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "10:00",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "11:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "11:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:40",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "13:00",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "13:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:30",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "13:40",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
             {
               "horario": "14:50",
               "idioma": "Español",
               "formato": "2D"
             },
             {
-              "horario": "17:10",
+              "horario": "15:30",
               "idioma": "Español",
-              "formato": "3D"
+              "formato": "2D"
             },
             {
-              "horario": "19:30",
+              "horario": "16:30",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "18:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "20:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "23:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "23:10",
               "idioma": "Español",
               "formato": "3D"
+            }
+          ]
+        },
+        {
+          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
+          "titulo": "DUNA: PARTE TRES",
+          "horarios": [
+            {
+              "horario": "10:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:10",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:40",
+              "idioma": "Ingles",
+              "formato": "2D PLUS SUB"
+            },
+            {
+              "horario": "21:00",
+              "idioma": "Ingles",
+              "formato": "2D PLUS SUB"
+            }
+          ]
+        },
+        {
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [
+            {
+              "horario": "16:50",
+              "idioma": "Español",
+              "formato": "2D"
             }
           ]
         },
@@ -107,7 +346,180 @@
           "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
           "horarios": [
             {
-              "horario": "15:00",
+              "horario": "19:00",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ciudad": "La Paz - Plaza 21 Mall",
+      "peliculas": [
+        {
+          "id": "4c0d2f5d-d262-43e4-9d64-ff6706f4d1bc",
+          "titulo": "AVENGERS- DOOMSDAY",
+          "horarios": [
+            {
+              "horario": "08:30",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "09:00",
+              "idioma": "Ingles",
+              "formato": "2D PLUS SUB"
+            },
+            {
+              "horario": "12:00",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "12:40",
+              "idioma": "Ingles",
+              "formato": "2D PLUS SUB"
+            },
+            {
+              "horario": "13:40",
+              "idioma": "Español",
+              "formato": "3D PLUS"
+            },
+            {
+              "horario": "15:30",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "16:20",
+              "idioma": "Ingles",
+              "formato": "2D PLUS SUB"
+            },
+            {
+              "horario": "17:20",
+              "idioma": "Español",
+              "formato": "3D PLUS"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "Ingles",
+              "formato": "2D PLUS SUB"
+            },
+            {
+              "horario": "21:00",
+              "idioma": "Español",
+              "formato": "3D PLUS"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            }
+          ]
+        },
+        {
+          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
+          "titulo": "DUNA: PARTE TRES",
+          "horarios": [
+            {
+              "horario": "19:10",
+              "idioma": "Ingles",
+              "formato": "2D PLUS SUB"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ciudad": "Santa Cruz",
+      "peliculas": [
+        {
+          "id": "4c0d2f5d-d262-43e4-9d64-ff6706f4d1bc",
+          "titulo": "AVENGERS- DOOMSDAY",
+          "horarios": [
+            {
+              "horario": "09:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "09:30",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "10:00",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "10:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "11:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:00",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "13:30",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "14:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:10",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:30",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "17:00",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "17:30",
               "idioma": "Español",
               "formato": "2D"
             },
@@ -117,7 +529,141 @@
               "formato": "2D"
             },
             {
+              "horario": "18:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "20:30",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
               "horario": "21:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "23:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "23:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "23:30",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "05c44f09-2957-4f39-890b-fb2a568327d0",
+          "titulo": "AVENGERS- DOOMSDAY Infinity Vision",
+          "horarios": [
+            {
+              "horario": "07:30",
+              "idioma": "Español",
+              "formato": "2D XL"
+            },
+            {
+              "horario": "11:00",
+              "idioma": "Español",
+              "formato": "2D XL"
+            },
+            {
+              "horario": "14:30",
+              "idioma": "Español",
+              "formato": "2D XL"
+            },
+            {
+              "horario": "18:00",
+              "idioma": "Español",
+              "formato": "2D XL"
+            },
+            {
+              "horario": "21:30",
+              "idioma": "Ingles",
+              "formato": "2D XL SUB"
+            }
+          ]
+        },
+        {
+          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
+          "titulo": "DUNA: PARTE TRES",
+          "horarios": [
+            {
+              "horario": "10:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "14:00",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "17:10",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:20",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "21:20",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
+          "titulo": "UNOS RATONCITOS EN APUROS",
+          "horarios": [
+            {
+              "horario": "09:30",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
+          "titulo": "GODZILLA MINUS ZERO",
+          "horarios": [
+            {
+              "horario": "10:30",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -128,12 +674,7 @@
           "titulo": "UNA AMISTAD GIGANTE",
           "horarios": [
             {
-              "horario": "16:20",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:30",
+              "horario": "11:10",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -142,65 +683,6 @@
         {
           "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea",
           "titulo": "LA NUEVA FOCKER",
-          "horarios": [
-            {
-              "horario": "14:10",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:35",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
-          "titulo": "DUNA: PARTE TRES",
-          "horarios": [
-            {
-              "horario": "16:20",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:20",
-              "idioma": "Español",
-              "formato": "2D XL - 2D XL KRONOS"
-            }
-          ]
-        },
-        {
-          "id": "7f8ea921-a6a0-49e6-897e-54acdf7b6ecd",
-          "titulo": "GODZILLA MINUS ZERO MINUS COLOR",
-          "horarios": [
-            {
-              "horario": "12:45",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "56607263-09ed-4958-a43a-7fa998404b30",
-          "titulo": "DUNE: PARTE 2",
-          "horarios": [
-            {
-              "horario": "13:00",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
-          "titulo": "UNOS RATONCITOS EN APUROS",
           "horarios": [
             {
               "horario": "13:10",
@@ -214,741 +696,7 @@
           "titulo": "ANIQUILACIÓN",
           "horarios": [
             {
-              "horario": "20:40",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "47fdfc92-9654-4c8b-86fa-9f62cb6cf1c2",
-          "titulo": "SIMÓN EL GATO TESTARUDO",
-          "horarios": [
-            {
-              "horario": "21:50",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "ciudad": "La Paz - Av Arce",
-      "peliculas": [
-        {
-          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
-          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-          "horarios": [
-            {
-              "horario": "13:20",
-              "idioma": "Español",
-              "formato": "2D XL"
-            },
-            {
-              "horario": "14:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:20",
-              "idioma": "Español",
-              "formato": "2D XL"
-            },
-            {
-              "horario": "17:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:55",
-              "idioma": "Español",
-              "formato": "4D E-MOTION"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "20:30",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "2202d14d-ea32-4e4d-a5b7-5eb628b5560b",
-          "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
-          "horarios": [
-            {
-              "horario": "14:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:00",
-              "idioma": "Español",
-              "formato": "4D E-MOTION"
-            },
-            {
-              "horario": "17:35",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "17:55",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:55",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:40",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "20:50",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:55",
-              "idioma": "Español",
-              "formato": "4D E-MOTION"
-            }
-          ]
-        },
-        {
-          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
-          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-          "horarios": [
-            {
-              "horario": "12:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "12:50",
-              "idioma": "Español",
-              "formato": "3D PLUS"
-            },
-            {
-              "horario": "13:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:40",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:10",
-              "idioma": "Español",
-              "formato": "3D PLUS"
-            },
-            {
-              "horario": "16:50",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:00",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
-          "titulo": "DUNA: PARTE TRES",
-          "horarios": [
-            {
-              "horario": "14:00",
-              "idioma": "Español",
-              "formato": "2D XL"
-            },
-            {
-              "horario": "14:20",
-              "idioma": "Ingles",
-              "formato": "2D PLUS SUB"
-            },
-            {
-              "horario": "17:10",
-              "idioma": "Español",
-              "formato": "2D XL"
-            },
-            {
-              "horario": "17:40",
-              "idioma": "Ingles",
-              "formato": "2D PLUS SUB"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "Ingles",
-              "formato": "2D XL SUB"
-            },
-            {
-              "horario": "20:20",
-              "idioma": "Español",
-              "formato": "2D XL"
-            },
-            {
-              "horario": "21:00",
-              "idioma": "Ingles",
-              "formato": "2D PLUS SUB"
-            }
-          ]
-        },
-        {
-          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea",
-          "titulo": "LA NUEVA FOCKER",
-          "horarios": [
-            {
-              "horario": "14:50",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "17:10",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "17:50",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6",
-          "titulo": "YO SOY ROCKY",
-          "horarios": [
-            {
-              "horario": "14:10",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:45",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "cb350d8c-fd61-41c9-8bd6-7befa596706e",
-          "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
-          "horarios": [
-            {
-              "horario": "14:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:40",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:10",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "04bc66ed-8295-4c65-a955-f132d1bd39ec",
-          "titulo": "UNA AMISTAD GIGANTE",
-          "horarios": [
-            {
-              "horario": "15:20",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:25",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "d78cf7a1-742e-40dd-b9d6-eae1078654fa",
-          "titulo": "ANIQUILACIÓN",
-          "horarios": [
-            {
-              "horario": "17:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:30",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1",
-          "titulo": "EL GATO CON SOMBRERO",
-          "horarios": [
-            {
-              "horario": "13:00",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
-          "titulo": "UNOS RATONCITOS EN APUROS",
-          "horarios": [
-            {
               "horario": "13:15",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "47fdfc92-9654-4c8b-86fa-9f62cb6cf1c2",
-          "titulo": "SIMÓN EL GATO TESTARUDO",
-          "horarios": [
-            {
-              "horario": "16:20",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
-          "titulo": "GODZILLA MINUS ZERO",
-          "horarios": [
-            {
-              "horario": "15:10",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:20",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "89636553-f0a2-4a17-83b4-9b0664a5c613",
-          "titulo": "REALMENTE AMOR",
-          "horarios": [
-            {
-              "horario": "14:55",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "7f8ea921-a6a0-49e6-897e-54acdf7b6ecd",
-          "titulo": "GODZILLA MINUS ZERO MINUS COLOR",
-          "horarios": [
-            {
-              "horario": "21:10",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "4301edf2-1293-472f-97fd-aa967c1bc59f",
-          "titulo": "EL RATÓN TERRORÍFICO",
-          "horarios": [
-            {
-              "horario": "21:35",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "ciudad": "La Paz - Plaza 21 Mall",
-      "peliculas": [
-        {
-          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
-          "titulo": "DUNA: PARTE TRES",
-          "horarios": [
-            {
-              "horario": "13:50",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "17:10",
-              "idioma": "Ingles",
-              "formato": "2D PLUS SUB"
-            },
-            {
-              "horario": "19:10",
-              "idioma": "Ingles",
-              "formato": "2D PLUS SUB"
-            },
-            {
-              "horario": "20:30",
-              "idioma": "Ingles",
-              "formato": "2D PLUS SUB"
-            },
-            {
-              "horario": "20:40",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            }
-          ]
-        },
-        {
-          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
-          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-          "horarios": [
-            {
-              "horario": "12:50",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "16:00",
-              "idioma": "Ingles",
-              "formato": "2D PLUS SUB"
-            },
-            {
-              "horario": "19:00",
-              "idioma": "Ingles",
-              "formato": "2D PLUS SUB"
-            }
-          ]
-        },
-        {
-          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
-          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-          "horarios": [
-            {
-              "horario": "16:05",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            }
-          ]
-        },
-        {
-          "id": "2202d14d-ea32-4e4d-a5b7-5eb628b5560b",
-          "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
-          "horarios": [
-            {
-              "horario": "12:40",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "15:50",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            }
-          ]
-        },
-        {
-          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea",
-          "titulo": "LA NUEVA FOCKER",
-          "horarios": [
-            {
-              "horario": "13:50",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "18:25",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "ciudad": "Santa Cruz",
-      "peliculas": [
-        {
-          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
-          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-          "horarios": [
-            {
-              "horario": "13:50",
-              "idioma": "Español",
-              "formato": "2D XL"
-            },
-            {
-              "horario": "14:50",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:50",
-              "idioma": "Ingles",
-              "formato": "2D SUB"
-            },
-            {
-              "horario": "17:50",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:50",
-              "idioma": "Ingles",
-              "formato": "2D SUB"
-            },
-            {
-              "horario": "20:50",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
-          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-          "horarios": [
-            {
-              "horario": "12:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:40",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "15:40",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:10",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:15",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "2202d14d-ea32-4e4d-a5b7-5eb628b5560b",
-          "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
-          "horarios": [
-            {
-              "horario": "14:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:30",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
-          "titulo": "DUNA: PARTE TRES",
-          "horarios": [
-            {
-              "horario": "16:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:10",
-              "idioma": "Ingles",
-              "formato": "2D XL SUB"
-            },
-            {
-              "horario": "19:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:20",
-              "idioma": "Ingles",
-              "formato": "2D XL SUB"
-            }
-          ]
-        },
-        {
-          "id": "04bc66ed-8295-4c65-a955-f132d1bd39ec",
-          "titulo": "UNA AMISTAD GIGANTE",
-          "horarios": [
-            {
-              "horario": "12:40",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:10",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "0fc7a2ed-e87e-40ec-9037-01ec158d5903",
-          "titulo": "UNOS RATONCITOS EN APUROS",
-          "horarios": [
-            {
-              "horario": "12:20",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:50",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:15",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "fe1fd682-f6a1-4d4e-8cfb-7cd405baefea",
-          "titulo": "LA NUEVA FOCKER",
-          "horarios": [
-            {
-              "horario": "14:05",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:10",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6",
-          "titulo": "YO SOY ROCKY",
-          "horarios": [
-            {
-              "horario": "13:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:35",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "d78cf7a1-742e-40dd-b9d6-eae1078654fa",
-          "titulo": "ANIQUILACIÓN",
-          "horarios": [
-            {
-              "horario": "13:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:00",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "89636553-f0a2-4a17-83b4-9b0664a5c613",
-          "titulo": "REALMENTE AMOR",
-          "horarios": [
-            {
-              "horario": "15:25",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
-          "titulo": "GODZILLA MINUS ZERO",
-          "horarios": [
-            {
-              "horario": "16:30",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "7f8ea921-a6a0-49e6-897e-54acdf7b6ecd",
-          "titulo": "GODZILLA MINUS ZERO MINUS COLOR",
-          "horarios": [
-            {
-              "horario": "21:15",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -958,5 +706,5 @@
     }
   ],
   "cine": "MULTICINE",
-  "fecha": "15/12/2026"
+  "fecha": "16/12/2026"
 }
