@@ -4,37 +4,6 @@
       "ciudad": "Cochabamba",
       "peliculas": [
         {
-          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
-          "titulo": "DUNA: PARTE TRES",
-          "horarios": [
-            {
-              "horario": "10:10",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:15",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:25",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:30",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
           "id": "25bac8e7-4094-463d-9e6d-0cad5ed67b01",
           "titulo": "AVENGERS: DOOMSDAY",
           "horarios": [
@@ -150,5 +119,5 @@
     }
   ],
   "cine": "SKYBOX",
-  "fecha": "17/12/2026"
+  "fecha": "18/12/2026"
 }
