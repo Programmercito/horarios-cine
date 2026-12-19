@@ -4,6 +4,37 @@
       "ciudad": "Cochabamba",
       "peliculas": [
         {
+          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
+          "titulo": "DUNA: PARTE TRES",
+          "horarios": [
+            {
+              "horario": "10:10",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:15",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:20",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:25",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "Doblada",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
           "id": "25bac8e7-4094-463d-9e6d-0cad5ed67b01",
           "titulo": "AVENGERS: DOOMSDAY",
           "horarios": [
@@ -96,6 +127,16 @@
               "horario": "16:20",
               "idioma": "Doblada",
               "formato": "2D"
+            },
+            {
+              "horario": "12:10",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:20",
+              "idioma": "Doblada",
+              "formato": "2D"
             }
           ]
         },
@@ -114,10 +155,31 @@
               "formato": "2D"
             }
           ]
+        },
+        {
+          "id": "fcf58c3e-29d7-4f53-830b-0c30d3f05b24",
+          "titulo": "EBENEZER: LOS FANTASMAS DE LA NAVIDAD",
+          "horarios": [
+            {
+              "horario": "15:10",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:15",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:25",
+              "idioma": "Doblada",
+              "formato": "2D"
+            }
+          ]
         }
       ]
     }
   ],
   "cine": "SKYBOX",
-  "fecha": "18/12/2026"
+  "fecha": "19/12/2026"
 }
