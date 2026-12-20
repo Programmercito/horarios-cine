@@ -3,7 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { Router } from '@angular/router';
 import { CityFilterService } from '../shared/citys/city-filter.service';
 import { catchError, EMPTY, of, tap } from 'rxjs';
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectorRef, Component, OnInit } from '@angular/core';
 import { Title, Meta } from '@angular/platform-browser';
 import { EncodingCine } from '../shared/common/encoding';
 
@@ -27,7 +27,8 @@ export class CityListComponent extends EncodingCine implements OnInit {
     private cityFilterService: CityFilterService,
     private router: Router,
     private title: Title,
-    private meta: Meta
+    private meta: Meta,
+    private changeDetectorRef: ChangeDetectorRef
   ) {
     super();
   }
@@ -88,13 +89,11 @@ export class CityListComponent extends EncodingCine implements OnInit {
       catchError(error => {
         if (error.status === 404) {
           console.warn(`File /${this.fileIndex}.json not found (404). Stopping.`);
-           this.cities = this.cityFilterService.filterCities(Array.from(this.allCities));
-           this.isLoading = false;
+           this.finishLoadingCities();
            return EMPTY;
         }
         console.error(`Error fetching /${this.fileIndex}.json:`, error);
-        this.cities = Array.from(this.allCities);
-        this.isLoading = false;
+        this.finishLoadingCities();
         return EMPTY;
       })
     ).subscribe(data => {
@@ -117,12 +116,12 @@ export class CityListComponent extends EncodingCine implements OnInit {
   private finishLoadingCities() {
     this.cities = this.cityFilterService.filterCities(Array.from(this.allCities));
     this.isLoading = false;
+    this.changeDetectorRef.markForCheck();
   }
 
   private fetchJsonFilesByIds(ids: number[], index: number) {
     if (index >= ids.length) {
-      this.cities = this.cityFilterService.filterCities(Array.from(this.allCities));
-      this.isLoading = false;
+      this.finishLoadingCities();
       return;
     }
 
@@ -136,18 +135,30 @@ export class CityListComponent extends EncodingCine implements OnInit {
         console.error(`Error fetching /${fileIndex}.json:`, error);
         return of(null);
       })
-    ).subscribe(data => {
-      if (data && data.ciudades) {
-        data.ciudades.forEach((cityData: any) => {
-          this.allCities.add(cityData.ciudad);
-        });
-      }
+    ).subscribe({
+      next: data => {
+        try {
+          if (data && Array.isArray(data.ciudades)) {
+            data.ciudades.forEach((cityData: any) => {
+              if (cityData?.ciudad) {
+                this.allCities.add(cityData.ciudad);
+              }
+            });
+          }
 
-      if (data) {
-        localStorage.setItem('cine_' + fileIndex, this.codificarBase64(JSON.stringify(data)));
-      }
+          if (data) {
+            localStorage.setItem('cine_' + fileIndex, this.codificarBase64(JSON.stringify(data)));
+          }
+        } catch (error) {
+          console.error(`Error processing /${fileIndex}.json:`, error);
+        }
 
-      this.fetchJsonFilesByIds(ids, index + 1);
+        this.fetchJsonFilesByIds(ids, index + 1);
+      },
+      error: error => {
+        console.error(`Unexpected error fetching /${fileIndex}.json:`, error);
+        this.fetchJsonFilesByIds(ids, index + 1);
+      }
     });
   }
   loadPeliculasData() {

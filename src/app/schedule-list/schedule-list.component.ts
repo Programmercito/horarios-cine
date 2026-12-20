@@ -1,5 +1,5 @@
 import { HttpClient } from '@angular/common/http';
-import { Component, ElementRef, OnDestroy, OnInit, ViewChild } from '@angular/core';
+import { ChangeDetectorRef, Component, ElementRef, OnDestroy, OnInit, ViewChild } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { catchError, EMPTY, of, tap } from 'rxjs';
 import { CommonModule } from '@angular/common';
@@ -45,7 +45,8 @@ export class ScheduleListComponent extends EncodingCine implements OnInit, OnDes
     private router: Router,
     private sanitizer: DomSanitizer,
     private title: Title,
-    private meta: Meta
+    private meta: Meta,
+    private changeDetectorRef: ChangeDetectorRef
   ) {
     super();
   }
@@ -293,6 +294,7 @@ export class ScheduleListComponent extends EncodingCine implements OnInit, OnDes
   private processPeliculasData(data: any) {
     this.pelidata = data || [];
     this.makeSchedule();
+    this.changeDetectorRef.markForCheck();
   }
   makeSchedule() {
     if (this.cinemaData && this.pelidata.length > 0) {

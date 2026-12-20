@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectorRef, Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { Title, Meta } from '@angular/platform-browser';
@@ -27,7 +27,8 @@ export class CinemaListComponent extends EncodingCine implements OnInit {
     private router: Router,
     private http: HttpClient,
     private title: Title,
-    private meta: Meta
+    private meta: Meta,
+    private changeDetectorRef: ChangeDetectorRef
   ) {
     super();
   }
@@ -181,6 +182,7 @@ export class CinemaListComponent extends EncodingCine implements OnInit {
           }
         }
       });
+      this.changeDetectorRef.markForCheck();
     }
   }
 
