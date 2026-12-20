@@ -3,91 +3,69 @@
     {
       "peliculas": [
         {
-          "id": "10971a95-b0cf-445d-b510-ebca382a5941",
-          "titulo": "CLAYFACE",
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
             {
-              "horario": "12:50",
-              "idioma": "DOB. AL ESPAÑOL",
-              "formato": "2D"
-            },
-            {
-              "horario": "",
+              "horario": "10:00",
               "idioma": "DOB. AL ESPAÑOL",
               "formato": "2D"
             }
           ]
         },
         {
-          "id": "89031883-dc9b-4993-9f62-4c3c9833e231",
-          "titulo": "SHERK 1 (RE ESTRENO ANIVERSARIO)",
+          "id": "9c9bde0a-af89-49a5-8864-4ce689a42d37",
+          "titulo": "DUNE 3",
           "horarios": [
             {
-              "horario": "10:50",
+              "horario": "12:10",
               "idioma": "DOB. AL ESPAÑOL",
               "formato": "2D"
             }
           ]
         },
         {
-          "id": "da9ea41a-1e41-44cf-821d-88140e83403a",
-          "titulo": "EL PODER DE LA RED",
+          "id": "25bac8e7-4094-463d-9e6d-0cad5ed67b01",
+          "titulo": "AVENGERS: DOOMSDAY",
           "horarios": [
             {
-              "horario": "10:30",
+              "horario": "15:20",
+              "idioma": "DOB. AL ESPAÑOL",
+              "formato": "3D"
+            },
+            {
+              "horario": "19:05",
+              "idioma": "DOB. AL ESPAÑOL",
+              "formato": "3D"
+            },
+            {
+              "horario": "22:40",
+              "idioma": "DOB. AL ESPAÑOL",
+              "formato": "3D"
+            }
+          ]
+        },
+        {
+          "id": "03e36d64-9e49-408b-99eb-b3d108cd32a7",
+          "titulo": "AVENGERS DOOMSDAY",
+          "horarios": [
+            {
+              "horario": "10:00",
               "idioma": "DOB. AL ESPAÑOL",
               "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6",
-          "titulo": "YO SOY ROCKY",
-          "horarios": [
+            },
             {
-              "horario": "12:45",
-              "idioma": "Doblado",
+              "horario": "13:30",
+              "idioma": "DOB. AL ESPAÑOL",
               "formato": "2D"
             },
             {
-              "horario": "17:05",
-              "idioma": "Doblado",
+              "horario": "17:20",
+              "idioma": "DOB. AL ESPAÑOL",
               "formato": "2D"
             },
             {
-              "horario": "19:55",
-              "idioma": "Doblado",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:10",
-              "idioma": "Doblado",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "c15f0c8b-a381-4418-97c0-0febac47d90c",
-          "titulo": "GODZILLA MINIUS ZERO",
-          "horarios": [
-            {
-              "horario": "15:00",
-              "idioma": "Doblado",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:35",
-              "idioma": "Doblado",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "ef80e015-df1a-41ef-91a3-cb042e512a1d",
-          "titulo": "COMO ROBAR UN BANCO",
-          "horarios": [
-            {
-              "horario": "17:05",
+              "horario": "21:10",
               "idioma": "DOB. AL ESPAÑOL",
               "formato": "2D"
             }
@@ -98,5 +76,5 @@
     }
   ],
   "cine": "MONJE",
-  "fecha": "15/11/2026"
+  "fecha": "20/12/2026"
 }

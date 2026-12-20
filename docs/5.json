@@ -4,120 +4,11 @@
       "ciudad": "Cochabamba",
       "peliculas": [
         {
-          "id": "10971a95-b0cf-445d-b510-ebca382a5941",
-          "titulo": "CLAYFACE",
+          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
+          "titulo": "DUNA: PARTE TRES",
           "horarios": [
             {
-              "horario": "13:05",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:15",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "7447037f-b1de-48d9-a689-2ce3b2463687",
-          "titulo": "GODZILLA MINUS ZERO",
-          "horarios": [
-            {
-              "horario": "11:30",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:30",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:30",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:10",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "b66fe578-6d53-4a5d-9896-a71aa51cee4d",
-          "titulo": "SHREK",
-          "horarios": [
-            {
-              "horario": "11:05",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "12:50",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:35",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:05",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:50",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:35",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "0d49a7e0-dad7-43d7-af3d-07e2b297d275",
-          "titulo": "PINOCHO SIN CUERDAS",
-          "horarios": [
-            {
-              "horario": "11:40",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1",
-          "titulo": "EL GATO CON SOMBRERO",
-          "horarios": [
-            {
-              "horario": "11:00",
+              "horario": "10:10",
               "idioma": "Doblada",
               "formato": "2D"
             },
@@ -127,54 +18,140 @@
               "formato": "2D"
             },
             {
-              "horario": "15:30",
+              "horario": "16:20",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "17:45",
+              "horario": "19:25",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "20:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "22:15",
+              "horario": "22:30",
               "idioma": "Doblada",
               "formato": "2D"
             }
           ]
         },
         {
-          "id": "309e9e5f-a9a5-429c-b802-ea461dc413f6",
-          "titulo": "YO SOY ROCKY",
+          "id": "25bac8e7-4094-463d-9e6d-0cad5ed67b01",
+          "titulo": "AVENGERS: DOOMSDAY",
           "horarios": [
             {
-              "horario": "11:25",
+              "horario": "10:40",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "13:50",
+              "horario": "13:40",
+              "idioma": "Doblada",
+              "formato": "3D"
+            },
+            {
+              "horario": "16:40",
+              "idioma": "Doblada",
+              "formato": "3D"
+            },
+            {
+              "horario": "19:40",
+              "idioma": "Doblada",
+              "formato": "3D"
+            },
+            {
+              "horario": "22:40",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "16:15",
+              "horario": "11:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS2D"
+            },
+            {
+              "horario": "14:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS2D"
+            },
+            {
+              "horario": "17:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS2D"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS2D"
+            },
+            {
+              "horario": "23:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS2D"
+            },
+            {
+              "horario": "10:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS3D"
+            },
+            {
+              "horario": "13:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS3D"
+            },
+            {
+              "horario": "16:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS3D"
+            },
+            {
+              "horario": "19:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS3D"
+            },
+            {
+              "horario": "22:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS3D"
+            },
+            {
+              "horario": "10:20",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "18:40",
+              "horario": "13:20",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "21:05",
+              "horario": "16:20",
               "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:10",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:20",
+              "idioma": "Doblada",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "3fc75119-2643-46af-bd33-9d1215c0078b",
+          "titulo": "AVENGERS: DOOMSDAY (SUBTITULADO)",
+          "horarios": [
+            {
+              "horario": "19:20",
+              "idioma": "Subtitulada",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:20",
+              "idioma": "Subtitulada",
               "formato": "2D"
             }
           ]
@@ -184,49 +161,17 @@
           "titulo": "EBENEZER: LOS FANTASMAS DE LA NAVIDAD",
           "horarios": [
             {
-              "horario": "15:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:40",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:50",
-              "idioma": "Doblada",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "d501b383-565a-40ca-ba4d-3b0c74427969",
-          "titulo": "LA URNA MALDITA",
-          "horarios": [
-            {
-              "horario": "11:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
               "horario": "15:10",
               "idioma": "Doblada",
               "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "46cd2e5a-24a3-4ba6-9d3c-2e667f19faa5",
-          "titulo": "CÓMO ROBAR UN BANCO",
-          "horarios": [
+            },
             {
-              "horario": "19:20",
+              "horario": "20:15",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "21:35",
+              "horario": "22:25",
               "idioma": "Doblada",
               "formato": "2D"
             }
@@ -236,5 +181,5 @@
     }
   ],
   "cine": "SKYBOX",
-  "fecha": "15/11/2026"
+  "fecha": "20/12/2026"
 }
