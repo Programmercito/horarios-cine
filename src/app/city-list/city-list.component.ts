@@ -18,7 +18,7 @@ export class CityListComponent extends EncodingCine implements OnInit {
   cities: string[] = [];
   currentYear = new Date().getFullYear();
   isLoading = true;
-  cinemaConfig: { [key: string]: boolean } = {};
+  cinemaConfig: { [key: string]: boolean | { enabled?: boolean } } = {};
   private fileIndex = 1;
   private allCities = new Set<string>();
 
@@ -53,7 +53,7 @@ export class CityListComponent extends EncodingCine implements OnInit {
   }
 
   private loadCinemaConfig() {
-    return this.http.get<{ [key: string]: boolean }>('/cinema-config.json').pipe(
+    return this.http.get<{ [key: string]: boolean | { enabled?: boolean } }>('/cinema-config.json').pipe(
       catchError(error => {
         console.error('Error loading cinema config:', error);
         return of({});
@@ -66,7 +66,10 @@ export class CityListComponent extends EncodingCine implements OnInit {
 
   private fetchJsonFiles() {
     const enabledIds = Object.keys(this.cinemaConfig)
-      .filter(id => this.cinemaConfig[id])
+      .filter(id => {
+        const config = this.cinemaConfig[id];
+        return typeof config === 'object' ? config.enabled === true : config === true;
+      })
       .map(id => Number(id))
       .filter(id => !isNaN(id))
       .sort((a, b) => a - b);
@@ -95,15 +98,25 @@ export class CityListComponent extends EncodingCine implements OnInit {
         return EMPTY;
       })
     ).subscribe(data => {
-      if (data && data.ciudades) {
-        data.ciudades.forEach((cityData: any) => {
-          this.allCities.add(cityData.ciudad);
-        });
+      if (!data || !Array.isArray(data.ciudades)) {
+        this.finishLoadingCities();
+        return;
       }
+
+      data.ciudades.forEach((cityData: any) => {
+        if (cityData?.ciudad) {
+          this.allCities.add(cityData.ciudad);
+        }
+      });
       localStorage.setItem('cine_' + this.fileIndex, this.codificarBase64(JSON.stringify(data)));
       this.fileIndex++;
       this.fetchJsonFilesSequential();
     });
+  }
+
+  private finishLoadingCities() {
+    this.cities = this.cityFilterService.filterCities(Array.from(this.allCities));
+    this.isLoading = false;
   }
 
   private fetchJsonFilesByIds(ids: number[], index: number) {
