@@ -17,6 +17,7 @@ import { EncodingCine } from '../shared/common/encoding';
 export class CityListComponent extends EncodingCine implements OnInit {
   cities: string[] = [];
   currentYear = new Date().getFullYear();
+  isLoading = true;
   cinemaConfig: { [key: string]: boolean } = {};
   private fileIndex = 1;
   private allCities = new Set<string>();
@@ -84,11 +85,13 @@ export class CityListComponent extends EncodingCine implements OnInit {
       catchError(error => {
         if (error.status === 404) {
           console.warn(`File /${this.fileIndex}.json not found (404). Stopping.`);
-          this.cities = this.cityFilterService.filterCities(Array.from(this.allCities));
-          return EMPTY;
+           this.cities = this.cityFilterService.filterCities(Array.from(this.allCities));
+           this.isLoading = false;
+           return EMPTY;
         }
         console.error(`Error fetching /${this.fileIndex}.json:`, error);
         this.cities = Array.from(this.allCities);
+        this.isLoading = false;
         return EMPTY;
       })
     ).subscribe(data => {
@@ -106,6 +109,7 @@ export class CityListComponent extends EncodingCine implements OnInit {
   private fetchJsonFilesByIds(ids: number[], index: number) {
     if (index >= ids.length) {
       this.cities = this.cityFilterService.filterCities(Array.from(this.allCities));
+      this.isLoading = false;
       return;
     }
 

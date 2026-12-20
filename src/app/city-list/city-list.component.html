@@ -28,14 +28,27 @@
       </div>
       <span class="section-hint">Elige dónde quieres ir al cine</span>
     </div>
-    <div class="city-buttons">
+    @if (isLoading) {
+    <div class="loading-state" role="status" aria-live="polite">
+      <span class="loading-spinner" aria-hidden="true"></span>
+      <span>Buscando ciudades con cartelera...</span>
+    </div>
+    } @else if (cities.length > 0) {
+    <div class="city-buttons" aria-label="Ciudades disponibles">
       @for (city of cities; track city) {
-        <button class="city-button" (click)="goToCinemas(city)">
+        <button class="city-button" type="button" (click)="goToCinemas(city)" [attr.aria-label]="'Ver cines en ' + city">
           <span class="city-copy"><span class="city-eyebrow">CARTELERA EN</span><span class="city-name">{{ city }}</span></span>
           <span class="arrow" aria-hidden="true">↗</span>
         </button>
       }
     </div>
+    } @else {
+    <div class="empty-state" role="status">
+      <span class="empty-icon" aria-hidden="true">◌</span>
+      <p>No encontramos ciudades disponibles.</p>
+      <span>Intenta nuevamente más tarde.</span>
+    </div>
+    }
   </div>
 
   <!-- Footer -->
