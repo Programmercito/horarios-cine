@@ -6,6 +6,7 @@ import { HttpClient } from '@angular/common/http';
 import { catchError, EMPTY, forkJoin, map, of } from 'rxjs';
 import { Cinema } from '../shared/models';
 import { EncodingCine } from '../shared/common/encoding';
+import { isSameCalendarDate } from '../shared/common/date';
 
 @Component({
   selector: 'app-cinema-list',
@@ -60,44 +61,37 @@ export class CinemaListComponent extends EncodingCine implements OnInit {
   }
 
   private loadCinemas(city: string) {
+    const enabledIds = Object.entries(this.cinemaConfig)
+      .filter(([, config]) => config.enabled)
+      .map(([key]) => Number(key))
+      .filter(id => !isNaN(id))
+      .sort((a, b) => a - b);
 
+    let needsRemoteData = !localStorage.getItem('peliculas');
 
-    const fetchFile = () => {
-      // Check localStorage first
-      let storedData: string | null = null;
-      storedData = localStorage.getItem('peliculas');
-      if (storedData) {
-        // recorro el this.cinemaConfig para cargar solo los cines habilitados
-        Object.entries(this.cinemaConfig).forEach(([key, config]) => {
-          const enabled = config.enabled;
-          try {
-            const storedSche = localStorage.getItem('cine_' + key);
-            if (storedSche) {
-              const data = JSON.parse(this.decodificarBase64(storedSche));
-              // Verificar si la fecha almacenada es actual
-              if (this.isDataCurrent(data)) {
-                this.processCinemaData(data, Number(key), city);
-              } else {
-                this.fetchRemoteCinemas(city);
-              }
-            } else {
-              this.fetchRemoteCinemas(city);
-            }
-          } catch (error) {
-            console.error('Error parsing stored data:', error);
-            // Si hay error, recargar desde remoto
-            this.fetchRemoteCinemas(city);
-            return;
-          }
+    enabledIds.forEach(fileIndex => {
+      try {
+        const storedData = localStorage.getItem('cine_' + fileIndex);
+        if (!storedData) {
+          needsRemoteData = true;
+          return;
+        }
 
-        });
-
-      } else {
-        this.fetchRemoteCinemas(city);
+        const data = JSON.parse(this.decodificarBase64(storedData));
+        if (this.isDataCurrent(data)) {
+          this.processCinemaData(data, fileIndex, city);
+        } else {
+          needsRemoteData = true;
+        }
+      } catch (error) {
+        console.error(`Error parsing stored data for cine_${fileIndex}:`, error);
+        needsRemoteData = true;
       }
-    };
+    });
 
-    fetchFile();
+    if (needsRemoteData) {
+      this.fetchRemoteCinemas(city);
+    }
   }
 
   private isDataCurrent(data: any): boolean {
@@ -105,13 +99,7 @@ export class CinemaListComponent extends EncodingCine implements OnInit {
       return false; // Si no hay fecha, consideramos que no es actual
     }
 
-    const today = new Date();
-    const dataDate = new Date(data.fecha);
-
-    // Comparar solo año, mes y día (ignorar hora)
-    return today.getFullYear() === dataDate.getFullYear() &&
-      today.getMonth() === dataDate.getMonth() &&
-      today.getDate() === dataDate.getDate();
+    return isSameCalendarDate(data.fecha);
   }
   private fetchRemoteCinemas(city: string) {
     const enabledIds = Object.keys(this.cinemaConfig)
@@ -239,12 +227,6 @@ export class CinemaListComponent extends EncodingCine implements OnInit {
       return false;
     }
 
-    const today = new Date();
-    const itemDate = new Date(item.fecha);
-
-    // Comparar solo año, mes y día (ignorar hora)
-    return today.getFullYear() === itemDate.getFullYear() &&
-      today.getMonth() === itemDate.getMonth() &&
-      today.getDate() === itemDate.getDate();
+    return isSameCalendarDate(item.fecha);
   }
 }

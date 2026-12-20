@@ -6,6 +6,7 @@ import { CommonModule } from '@angular/common';
 import { DomSanitizer, SafeResourceUrl, Title, Meta } from '@angular/platform-browser';
 import { CineData, Ciudad, Horario, Pelicula, PeliculaHorario } from '../shared/models';
 import { EncodingCine } from '../shared/common/encoding';
+import { isSameCalendarDate } from '../shared/common/date';
 
 @Component({
   selector: 'app-schedule-list',
@@ -98,13 +99,7 @@ export class ScheduleListComponent extends EncodingCine implements OnInit, OnDes
       return false; // Si no hay fecha, consideramos que no es actual
     }
 
-    const today = new Date();
-    const dataDate = new Date(data.fecha);
-
-    // Comparar solo año, mes y día (ignorar hora)
-    return today.getFullYear() === dataDate.getFullYear() &&
-      today.getMonth() === dataDate.getMonth() &&
-      today.getDate() === dataDate.getDate();
+    return isSameCalendarDate(data.fecha);
   }
 
   private fetchAllRemoteCinemas(targetCinemId: string) {
@@ -216,13 +211,7 @@ export class ScheduleListComponent extends EncodingCine implements OnInit, OnDes
       return false;
     }
 
-    const today = new Date();
-    const itemDate = new Date(item.fecha);
-
-    // Comparar solo año, mes y día (ignorar hora)
-    return today.getFullYear() === itemDate.getFullYear() &&
-      today.getMonth() === itemDate.getMonth() &&
-      today.getDate() === itemDate.getDate();
+    return isSameCalendarDate(item.fecha);
   }
 
   private fetchRemotePeliculas() {
