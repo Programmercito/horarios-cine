@@ -39,6 +39,16 @@
           "titulo": "AVENGERS: DOOMSDAY",
           "horarios": [
             {
+              "horario": "12:10",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:20",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
               "horario": "10:40",
               "idioma": "Doblada",
               "formato": "2D"
@@ -127,16 +137,6 @@
               "horario": "16:20",
               "idioma": "Doblada",
               "formato": "2D"
-            },
-            {
-              "horario": "12:10",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:20",
-              "idioma": "Doblada",
-              "formato": "2D"
             }
           ]
         },
@@ -166,12 +166,12 @@
               "formato": "2D"
             },
             {
-              "horario": "20:15",
+              "horario": "20:20",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "22:25",
+              "horario": "22:30",
               "idioma": "Doblada",
               "formato": "2D"
             }
@@ -181,5 +181,5 @@
     }
   ],
   "cine": "SKYBOX",
-  "fecha": "20/12/2026"
+  "fecha": "21/12/2026"
 }
