@@ -8,12 +8,22 @@
           "titulo": "DUNA: PARTE TRES",
           "horarios": [
             {
+              "horario": "22:20",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
               "horario": "13:30",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
               "horario": "18:40",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:30",
               "idioma": "Doblada",
               "formato": "2D"
             }
@@ -39,32 +49,62 @@
               "formato": "2D"
             },
             {
-              "horario": "11:40",
+              "horario": "20:20",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "14:40",
+              "horario": "23:20",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "10:40",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:40",
               "idioma": "Doblada",
               "formato": "3D"
             },
             {
-              "horario": "17:40",
+              "horario": "16:40",
               "idioma": "Doblada",
               "formato": "3D"
             },
             {
-              "horario": "12:00",
+              "horario": "19:40",
+              "idioma": "Doblada",
+              "formato": "3D"
+            },
+            {
+              "horario": "22:40",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "15:00",
+              "horario": "11:00",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "18:00",
+              "horario": "14:00",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "17:00",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:00",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "23:00",
               "idioma": "Doblada",
               "formato": "2D"
             },
@@ -85,6 +125,11 @@
             },
             {
               "horario": "19:00",
+              "idioma": "Doblada",
+              "formato": "ATMOS3D"
+            },
+            {
+              "horario": "22:00",
               "idioma": "Doblada",
               "formato": "ATMOS3D"
             },
@@ -136,5 +181,5 @@
     }
   ],
   "cine": "SKYBOX",
-  "fecha": "24/12/2026"
+  "fecha": "25/12/2026"
 }
