@@ -188,11 +188,6 @@
               "formato": "3D"
             },
             {
-              "horario": "12:50",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
               "horario": "13:10",
               "idioma": "Español",
               "formato": "3D PLUS"
@@ -238,11 +233,6 @@
               "formato": "3D"
             },
             {
-              "horario": "16:20",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
               "horario": "16:40",
               "idioma": "Español",
               "formato": "2D"
@@ -256,6 +246,11 @@
               "horario": "17:00",
               "idioma": "Español",
               "formato": "3D"
+            },
+            {
+              "horario": "17:20",
+              "idioma": "Español",
+              "formato": "2D"
             },
             {
               "horario": "17:20",
@@ -288,14 +283,14 @@
               "formato": "3D"
             },
             {
-              "horario": "20:00",
-              "idioma": "Ingles",
-              "formato": "2D SUB"
-            },
-            {
               "horario": "20:10",
               "idioma": "Español",
               "formato": "2D"
+            },
+            {
+              "horario": "20:20",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
             },
             {
               "horario": "20:30",
@@ -339,22 +334,17 @@
           "titulo": "AVENGERS- DOOMSDAY Infinity Vision",
           "horarios": [
             {
-              "horario": "14:30",
-              "idioma": "Español",
-              "formato": "2D XL"
-            },
-            {
               "horario": "15:00",
               "idioma": "Español",
               "formato": "4D E-MOTION"
             },
             {
-              "horario": "15:30",
+              "horario": "16:40",
               "idioma": "Español",
               "formato": "3D XL"
             },
             {
-              "horario": "18:00",
+              "horario": "17:00",
               "idioma": "Español",
               "formato": "2D XL"
             },
@@ -364,12 +354,12 @@
               "formato": "4D E-MOTION"
             },
             {
-              "horario": "19:00",
+              "horario": "20:00",
               "idioma": "Español",
               "formato": "3D XL"
             },
             {
-              "horario": "21:30",
+              "horario": "20:10",
               "idioma": "Español",
               "formato": "2D XL"
             },
@@ -379,9 +369,14 @@
               "formato": "4D E-MOTION"
             },
             {
-              "horario": "22:30",
+              "horario": "23:10",
               "idioma": "Español",
               "formato": "3D XL"
+            },
+            {
+              "horario": "23:15",
+              "idioma": "Español",
+              "formato": "2D XL"
             }
           ]
         },
@@ -408,6 +403,22 @@
               "horario": "22:40",
               "idioma": "Español",
               "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "e1b1110d-7378-4923-9dc6-3fc540cab465",
+          "titulo": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA - LIVE VIEWING Delayed Live",
+          "horarios": [
+            {
+              "horario": "13:00",
+              "idioma": "Coreano",
+              "formato": "LIVE STREAM"
+            },
+            {
+              "horario": "13:00",
+              "idioma": "Coreano",
+              "formato": "LIVE STREAM"
             }
           ]
         },
@@ -755,5 +766,5 @@
     }
   ],
   "cine": "MULTICINE",
-  "fecha": "28/12/2026"
+  "fecha": "29/12/2026"
 }
