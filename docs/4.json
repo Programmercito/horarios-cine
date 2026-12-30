@@ -4,32 +4,6 @@
       "ciudad": "Santa Cruz",
       "peliculas": [
         {
-          "id": "9bd825d2-ca53-479e-a04f-37c29808d27d",
-          "titulo": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA LIVE VIEWING",
-          "horarios": [
-            {
-              "horario": "09:00",
-              "idioma": "Lenguaje Original",
-              "formato": "2D"
-            },
-            {
-              "horario": "09:00",
-              "idioma": "Lenguaje Original",
-              "formato": "2D"
-            },
-            {
-              "horario": "09:00",
-              "idioma": "Lenguaje Original",
-              "formato": "2D"
-            },
-            {
-              "horario": "09:00",
-              "idioma": "Lenguaje Original",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
           "id": "25bac8e7-4094-463d-9e6d-0cad5ed67b01",
           "titulo": "AVENGERS: DOOMSDAY",
           "horarios": [
@@ -37,6 +11,11 @@
               "horario": "06:20",
               "idioma": "Doblada",
               "formato": "3D"
+            },
+            {
+              "horario": "06:20",
+              "idioma": "Subtitulada",
+              "formato": "2D"
             },
             {
               "horario": "06:40",
@@ -54,6 +33,11 @@
               "formato": "3D"
             },
             {
+              "horario": "07:20",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
               "horario": "07:40",
               "idioma": "Doblada",
               "formato": "2D"
@@ -64,14 +48,24 @@
               "formato": "3D"
             },
             {
-              "horario": "08:50",
-              "idioma": "Subtitulada",
+              "horario": "08:10",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "08:30",
+              "idioma": "Doblada",
               "formato": "2D"
             },
             {
               "horario": "09:20",
               "idioma": "Doblada",
               "formato": "3D"
+            },
+            {
+              "horario": "09:30",
+              "idioma": "Subtitulada",
+              "formato": "2D"
             },
             {
               "horario": "09:40",
@@ -94,6 +88,11 @@
               "formato": "3D"
             },
             {
+              "horario": "10:40",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
               "horario": "11:00",
               "idioma": "Doblada",
               "formato": "2D"
@@ -104,8 +103,13 @@
               "formato": "3D"
             },
             {
-              "horario": "12:00",
-              "idioma": "Subtitulada",
+              "horario": "11:30",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "11:50",
+              "idioma": "Doblada",
               "formato": "2D"
             },
             {
@@ -114,8 +118,8 @@
               "formato": "3D"
             },
             {
-              "horario": "12:50",
-              "idioma": "Doblada",
+              "horario": "12:40",
+              "idioma": "Subtitulada",
               "formato": "2D"
             },
             {
@@ -127,11 +131,6 @@
               "horario": "13:00",
               "idioma": "Doblada",
               "formato": "3D"
-            },
-            {
-              "horario": "13:10",
-              "idioma": "Doblada",
-              "formato": "2D"
             },
             {
               "horario": "13:20",
@@ -159,8 +158,13 @@
               "formato": "3D"
             },
             {
+              "horario": "14:50",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
               "horario": "15:10",
-              "idioma": "Subtitulada",
+              "idioma": "Doblada",
               "formato": "2D"
             },
             {
@@ -174,19 +178,19 @@
               "formato": "3D"
             },
             {
-              "horario": "16:20",
-              "idioma": "Doblada",
-              "formato": "3D"
-            },
-            {
-              "horario": "16:20",
-              "idioma": "Doblada",
+              "horario": "15:50",
+              "idioma": "Subtitulada",
               "formato": "2D"
             },
             {
-              "horario": "16:40",
-              "idioma": "Subtitulada",
+              "horario": "16:20",
+              "idioma": "Doblada",
               "formato": "3D"
+            },
+            {
+              "horario": "16:40",
+              "idioma": "Doblada",
+              "formato": "2D"
             },
             {
               "horario": "17:20",
@@ -209,8 +213,8 @@
               "formato": "3D"
             },
             {
-              "horario": "18:20",
-              "idioma": "Subtitulada",
+              "horario": "18:10",
+              "idioma": "Doblada",
               "formato": "2D"
             },
             {
@@ -229,12 +233,27 @@
               "formato": "3D"
             },
             {
+              "horario": "19:00",
+              "idioma": "Subtitulada",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:15",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
               "horario": "19:20",
               "idioma": "Subtitulada",
               "formato": "2D"
             },
             {
-              "horario": "19:30",
+              "horario": "19:35",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:50",
               "idioma": "Doblada",
               "formato": "2D"
             }
@@ -245,7 +264,17 @@
           "titulo": "DUNA: PARTE 3",
           "horarios": [
             {
-              "horario": "13:30",
+              "horario": "06:50",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "10:00",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:00",
               "idioma": "Doblada",
               "formato": "2D"
             },
@@ -255,7 +284,7 @@
               "formato": "2D"
             },
             {
-              "horario": "17:00",
+              "horario": "16:10",
               "idioma": "Doblada",
               "formato": "2D"
             }
@@ -297,5 +326,5 @@
     }
   ],
   "cine": "CINEMARK",
-  "fecha": "29/12/2026"
+  "fecha": "30/12/2026"
 }
