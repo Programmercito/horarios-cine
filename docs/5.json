@@ -8,17 +8,7 @@
           "titulo": "DUNA: PARTE TRES",
           "horarios": [
             {
-              "horario": "13:30",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "18:40",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "21:30",
+              "horario": "18:20",
               "idioma": "Doblada",
               "formato": "2D"
             }
@@ -29,102 +19,12 @@
           "titulo": "AVENGERS: DOOMSDAY",
           "horarios": [
             {
-              "horario": "11:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
               "horario": "10:40",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "13:40",
-              "idioma": "Doblada",
-              "formato": "3D"
-            },
-            {
-              "horario": "16:40",
-              "idioma": "Doblada",
-              "formato": "3D"
-            },
-            {
-              "horario": "19:40",
-              "idioma": "Doblada",
-              "formato": "3D"
-            },
-            {
-              "horario": "11:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "14:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "20:00",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "10:00",
-              "idioma": "Doblada",
-              "formato": "ATMOS3D"
-            },
-            {
-              "horario": "13:00",
-              "idioma": "Doblada",
-              "formato": "ATMOS3D"
-            },
-            {
-              "horario": "16:00",
-              "idioma": "Doblada",
-              "formato": "ATMOS3D"
-            },
-            {
-              "horario": "19:00",
-              "idioma": "Doblada",
-              "formato": "ATMOS3D"
-            },
-            {
-              "horario": "10:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "16:20",
-              "idioma": "Doblada",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:20",
+              "horario": "13:25",
               "idioma": "Doblada",
               "formato": "2D"
             }
@@ -135,14 +35,65 @@
           "titulo": "EBENEZER: LOS FANTASMAS DE LA NAVIDAD",
           "horarios": [
             {
-              "horario": "11:20",
+              "horario": "16:10",
+              "idioma": "Doblada",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "4ddc218c-9444-442e-94a3-4b3597c74205",
+          "titulo": "JUMANJI: EN EL MUNDO REAL",
+          "horarios": [
+            {
+              "horario": "10:00",
               "idioma": "Doblada",
               "formato": "2D"
             },
             {
-              "horario": "16:30",
+              "horario": "12:15",
               "idioma": "Doblada",
               "formato": "2D"
+            },
+            {
+              "horario": "14:30",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:45",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:00",
+              "idioma": "Doblada",
+              "formato": "3D"
+            },
+            {
+              "horario": "10:40",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "12:55",
+              "idioma": "Doblada",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:10",
+              "idioma": "Doblada",
+              "formato": "ATMOS3D"
+            },
+            {
+              "horario": "17:25",
+              "idioma": "Doblada",
+              "formato": "ATMOS3D"
+            },
+            {
+              "horario": "19:40",
+              "idioma": "Doblada",
+              "formato": "ATMOS3D"
             }
           ]
         }
@@ -150,5 +101,5 @@
     }
   ],
   "cine": "SKYBOX",
-  "fecha": "30/12/2026"
+  "fecha": "31/12/2026"
 }
