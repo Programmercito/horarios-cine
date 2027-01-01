@@ -8,39 +8,24 @@
           "titulo": "JUMANJI: EN EL MUNDO REAL",
           "horarios": [
             {
-              "horario": "10:20",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "11:50",
-              "idioma": "Español",
-              "formato": "2D - 2D KRONOS"
-            },
-            {
-              "horario": "12:50",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
               "horario": "13:00",
               "idioma": "Español",
               "formato": "3D"
             },
             {
-              "horario": "13:15",
+              "horario": "13:40",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "13:45",
               "idioma": "Español",
               "formato": "3D XL - 3D XL KRONOS"
             },
             {
-              "horario": "14:20",
+              "horario": "14:40",
               "idioma": "Español",
               "formato": "2D - 2D KRONOS"
-            },
-            {
-              "horario": "15:20",
-              "idioma": "Español",
-              "formato": "2D"
             },
             {
               "horario": "15:40",
@@ -48,14 +33,14 @@
               "formato": "3D"
             },
             {
-              "horario": "16:50",
-              "idioma": "Español",
-              "formato": "2D - 2D KRONOS"
-            },
-            {
-              "horario": "17:50",
+              "horario": "16:20",
               "idioma": "Español",
               "formato": "2D"
+            },
+            {
+              "horario": "17:20",
+              "idioma": "Español",
+              "formato": "2D - 2D KRONOS"
             },
             {
               "horario": "18:20",
@@ -65,10 +50,30 @@
             {
               "horario": "19:00",
               "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "Español",
               "formato": "3D XL - 3D XL KRONOS"
             },
             {
-              "horario": "19:20",
+              "horario": "20:00",
+              "idioma": "Español",
+              "formato": "2D - 2D KRONOS"
+            },
+            {
+              "horario": "21:00",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "21:40",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:30",
               "idioma": "Español",
               "formato": "2D - 2D KRONOS"
             }
@@ -79,14 +84,14 @@
           "titulo": "AVENGERS- DOOMSDAY",
           "horarios": [
             {
-              "horario": "11:40",
-              "idioma": "Español",
-              "formato": "3D"
-            },
-            {
               "horario": "12:30",
               "idioma": "Español",
               "formato": "2D"
+            },
+            {
+              "horario": "13:40",
+              "idioma": "Español",
+              "formato": "3D - 3D KRONOS"
             },
             {
               "horario": "14:40",
@@ -99,6 +104,11 @@
               "formato": "2D"
             },
             {
+              "horario": "16:40",
+              "idioma": "Español",
+              "formato": "3D - 3D KRONOS"
+            },
+            {
               "horario": "17:40",
               "idioma": "Español",
               "formato": "3D"
@@ -107,6 +117,26 @@
               "horario": "18:40",
               "idioma": "Español",
               "formato": "2D"
+            },
+            {
+              "horario": "19:40",
+              "idioma": "Español",
+              "formato": "3D - 3D KRONOS"
+            },
+            {
+              "horario": "20:40",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "21:40",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:40",
+              "idioma": "Español",
+              "formato": "3D - 3D KRONOS"
             }
           ]
         },
@@ -115,54 +145,28 @@
           "titulo": "AVENGERS- DOOMSDAY Infinity Vision",
           "horarios": [
             {
-              "horario": "10:20",
+              "horario": "16:10",
               "idioma": "Español",
               "formato": "3D XL - 3D XL KRONOS"
             },
             {
-              "horario": "12:10",
-              "idioma": "Español",
-              "formato": "3D - 3D KRONOS"
-            },
-            {
-              "horario": "15:10",
-              "idioma": "Español",
-              "formato": "3D - 3D KRONOS"
-            },
-            {
-              "horario": "16:00",
+              "horario": "22:00",
               "idioma": "Español",
               "formato": "3D XL - 3D XL KRONOS"
-            },
-            {
-              "horario": "18:10",
-              "idioma": "Español",
-              "formato": "3D - 3D KRONOS"
             }
           ]
         },
         {
-          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
-          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "id": "566b7a25-a1ba-413c-8a9c-bb1cdc671328",
+          "titulo": "SANGUINE: SANGRE MALDITA",
           "horarios": [
             {
-              "horario": "10:20",
+              "horario": "12:45",
               "idioma": "Español",
               "formato": "2D"
             },
             {
-              "horario": "16:50",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "e51e4e45-29e9-448b-a3d2-01a4c0d5d0f1",
-          "titulo": "EL GATO CON SOMBRERO",
-          "horarios": [
-            {
-              "horario": "12:30",
+              "horario": "19:00",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -176,15 +180,20 @@
               "horario": "14:50",
               "idioma": "Español",
               "formato": "2D"
+            },
+            {
+              "horario": "21:10",
+              "idioma": "Español",
+              "formato": "2D"
             }
           ]
         },
         {
-          "id": "566b7a25-a1ba-413c-8a9c-bb1cdc671328",
-          "titulo": "SANGUINE: SANGRE MALDITA",
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
             {
-              "horario": "19:00",
+              "horario": "16:50",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -200,49 +209,14 @@
           "titulo": "JUMANJI: EN EL MUNDO REAL",
           "horarios": [
             {
-              "horario": "10:00",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "10:20",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "10:30",
+              "horario": "12:30",
               "idioma": "Español",
               "formato": "3D"
-            },
-            {
-              "horario": "11:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "11:30",
-              "idioma": "Español",
-              "formato": "3D XL"
             },
             {
               "horario": "12:45",
               "idioma": "Español",
               "formato": "2D PLUS"
-            },
-            {
-              "horario": "12:50",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:00",
-              "idioma": "Español",
-              "formato": "3D"
-            },
-            {
-              "horario": "13:10",
-              "idioma": "Español",
-              "formato": "2D"
             },
             {
               "horario": "13:30",
@@ -260,9 +234,14 @@
               "formato": "3D XL"
             },
             {
-              "horario": "15:20",
+              "horario": "14:30",
               "idioma": "Español",
               "formato": "2D"
+            },
+            {
+              "horario": "15:00",
+              "idioma": "Español",
+              "formato": "3D"
             },
             {
               "horario": "15:20",
@@ -270,9 +249,9 @@
               "formato": "2D PLUS"
             },
             {
-              "horario": "15:40",
+              "horario": "15:20",
               "idioma": "Español",
-              "formato": "3D"
+              "formato": "2D"
             },
             {
               "horario": "16:00",
@@ -285,9 +264,14 @@
               "formato": "3D XL"
             },
             {
-              "horario": "17:50",
+              "horario": "17:10",
               "idioma": "Español",
               "formato": "2D"
+            },
+            {
+              "horario": "17:40",
+              "idioma": "Español",
+              "formato": "3D"
             },
             {
               "horario": "18:00",
@@ -295,17 +279,7 @@
               "formato": "2D PLUS"
             },
             {
-              "horario": "18:15",
-              "idioma": "Español",
-              "formato": "3D"
-            },
-            {
               "horario": "18:40",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "19:00",
               "idioma": "Español",
               "formato": "2D"
             },
@@ -318,6 +292,46 @@
               "horario": "19:30",
               "idioma": "Español",
               "formato": "4D E-MOTION"
+            },
+            {
+              "horario": "19:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:15",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "20:40",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "20:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:50",
+              "idioma": "Español",
+              "formato": "3D XL"
+            },
+            {
+              "horario": "22:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:50",
+              "idioma": "Español",
+              "formato": "3D"
             }
           ]
         },
@@ -326,34 +340,14 @@
           "titulo": "AVENGERS- DOOMSDAY",
           "horarios": [
             {
-              "horario": "11:00",
-              "idioma": "Español",
-              "formato": "3D"
-            },
-            {
-              "horario": "11:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "11:30",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
-            {
-              "horario": "11:40",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "12:00",
-              "idioma": "Ingles",
-              "formato": "2D SUB"
-            },
-            {
-              "horario": "12:00",
+              "horario": "13:20",
               "idioma": "Español",
               "formato": "3D PLUS"
+            },
+            {
+              "horario": "13:20",
+              "idioma": "Español",
+              "formato": "2D"
             },
             {
               "horario": "14:10",
@@ -366,22 +360,22 @@
               "formato": "2D PLUS"
             },
             {
-              "horario": "14:40",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
               "horario": "15:10",
               "idioma": "Español",
               "formato": "2D"
             },
             {
-              "horario": "15:10",
+              "horario": "16:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "16:30",
               "idioma": "Español",
               "formato": "3D PLUS"
             },
             {
-              "horario": "16:45",
+              "horario": "17:00",
               "idioma": "Español",
               "formato": "2D"
             },
@@ -389,11 +383,6 @@
               "horario": "17:20",
               "idioma": "Español",
               "formato": "3D"
-            },
-            {
-              "horario": "17:40",
-              "idioma": "Español",
-              "formato": "2D"
             },
             {
               "horario": "17:50",
@@ -406,9 +395,34 @@
               "formato": "2D"
             },
             {
-              "horario": "18:20",
+              "horario": "19:40",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "19:40",
               "idioma": "Español",
               "formato": "3D PLUS"
+            },
+            {
+              "horario": "20:30",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "21:00",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "21:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:45",
+              "idioma": "Español",
+              "formato": "2D"
             }
           ]
         },
@@ -417,17 +431,12 @@
           "titulo": "AVENGERS- DOOMSDAY Infinity Vision",
           "horarios": [
             {
-              "horario": "10:50",
-              "idioma": "Español",
-              "formato": "4D E-MOTION"
-            },
-            {
-              "horario": "12:20",
+              "horario": "12:40",
               "idioma": "Español",
               "formato": "3D XL"
             },
             {
-              "horario": "15:30",
+              "horario": "15:50",
               "idioma": "Español",
               "formato": "3D XL"
             },
@@ -437,25 +446,19 @@
               "formato": "4D E-MOTION"
             },
             {
-              "horario": "18:45",
+              "horario": "19:00",
               "idioma": "Español",
               "formato": "3D XL"
-            }
-          ]
-        },
-        {
-          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
-          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-          "horarios": [
-            {
-              "horario": "10:40",
-              "idioma": "Español",
-              "formato": "2D"
             },
             {
-              "horario": "17:10",
+              "horario": "22:00",
               "idioma": "Español",
-              "formato": "2D"
+              "formato": "4D E-MOTION"
+            },
+            {
+              "horario": "22:10",
+              "idioma": "Español",
+              "formato": "3D XL"
             }
           ]
         },
@@ -469,7 +472,12 @@
               "formato": "2D"
             },
             {
-              "horario": "19:40",
+              "horario": "20:00",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:00",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -488,26 +496,20 @@
               "horario": "19:20",
               "idioma": "Español",
               "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
-          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-          "horarios": [
+            },
             {
-              "horario": "10:10",
+              "horario": "21:30",
               "idioma": "Español",
               "formato": "2D"
             }
           ]
         },
         {
-          "id": "cb350d8c-fd61-41c9-8bd6-7befa596706e",
-          "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
           "horarios": [
             {
-              "horario": "14:30",
+              "horario": "17:10",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -518,7 +520,34 @@
           "titulo": "DUNA: PARTE TRES",
           "horarios": [
             {
-              "horario": "16:00",
+              "horario": "17:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "22:45",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            }
+          ]
+        },
+        {
+          "id": "b56d6dfe-61d6-4399-a95c-17936e40790f",
+          "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+          "horarios": [
+            {
+              "horario": "12:20",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "cb350d8c-fd61-41c9-8bd6-7befa596706e",
+          "titulo": "EBENEZER: LOS FANTASMAS DE NAVIDAD",
+          "horarios": [
+            {
+              "horario": "14:40",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -533,16 +562,6 @@
           "id": "4c0d2f5d-d262-43e4-9d64-ff6706f4d1bc",
           "titulo": "AVENGERS- DOOMSDAY",
           "horarios": [
-            {
-              "horario": "11:30",
-              "idioma": "Español",
-              "formato": "3D PLUS"
-            },
-            {
-              "horario": "12:00",
-              "idioma": "Español",
-              "formato": "2D PLUS"
-            },
             {
               "horario": "14:40",
               "idioma": "Español",
@@ -562,6 +581,16 @@
               "horario": "18:20",
               "idioma": "Español",
               "formato": "2D PLUS"
+            },
+            {
+              "horario": "21:00",
+              "idioma": "Español",
+              "formato": "3D PLUS"
+            },
+            {
+              "horario": "21:30",
+              "idioma": "Ingles",
+              "formato": "2D PLUS SUB"
             }
           ]
         },
@@ -570,27 +599,37 @@
           "titulo": "JUMANJI: EN EL MUNDO REAL",
           "horarios": [
             {
-              "horario": "13:45",
+              "horario": "12:45",
               "idioma": "Español",
               "formato": "2D PLUS"
             },
             {
-              "horario": "15:30",
-              "idioma": "Ingles",
-              "formato": "2D PLUS SUB"
+              "horario": "14:10",
+              "idioma": "Español",
+              "formato": "3D PLUS"
             },
             {
-              "horario": "16:20",
+              "horario": "15:20",
               "idioma": "Español",
               "formato": "2D PLUS"
             },
             {
-              "horario": "18:10",
+              "horario": "16:50",
               "idioma": "Ingles",
               "formato": "2D PLUS SUB"
             },
             {
-              "horario": "19:00",
+              "horario": "18:00",
+              "idioma": "Español",
+              "formato": "2D PLUS"
+            },
+            {
+              "horario": "19:30",
+              "idioma": "Ingles",
+              "formato": "2D PLUS SUB"
+            },
+            {
+              "horario": "20:40",
               "idioma": "Español",
               "formato": "3D PLUS"
             }
@@ -601,7 +640,7 @@
           "titulo": "DUNA: PARTE TRES",
           "horarios": [
             {
-              "horario": "12:20",
+              "horario": "22:10",
               "idioma": "Español",
               "formato": "2D PLUS"
             }
@@ -617,17 +656,7 @@
           "titulo": "JUMANJI: EN EL MUNDO REAL",
           "horarios": [
             {
-              "horario": "11:30",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "11:50",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "12:20",
+              "horario": "12:30",
               "idioma": "Español",
               "formato": "2D"
             },
@@ -637,12 +666,17 @@
               "formato": "2D XL"
             },
             {
-              "horario": "14:00",
+              "horario": "13:50",
               "idioma": "Español",
               "formato": "2D"
             },
             {
               "horario": "14:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "15:10",
               "idioma": "Español",
               "formato": "2D"
             },
@@ -657,12 +691,7 @@
               "formato": "2D"
             },
             {
-              "horario": "17:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "17:50",
+              "horario": "17:45",
               "idioma": "Español",
               "formato": "2D"
             },
@@ -677,14 +706,29 @@
               "formato": "2D"
             },
             {
-              "horario": "19:25",
+              "horario": "19:30",
+              "idioma": "Español",
+              "formato": "2D XL"
+            },
+            {
+              "horario": "19:50",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:20",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:40",
               "idioma": "Ingles",
               "formato": "2D SUB"
             },
             {
-              "horario": "19:30",
+              "horario": "22:50",
               "idioma": "Español",
-              "formato": "2D XL"
+              "formato": "2D"
             }
           ]
         },
@@ -693,29 +737,14 @@
           "titulo": "AVENGERS- DOOMSDAY",
           "horarios": [
             {
-              "horario": "10:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "10:00",
-              "idioma": "Español",
-              "formato": "3D"
-            },
-            {
-              "horario": "11:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
-              "horario": "13:00",
-              "idioma": "Español",
-              "formato": "2D"
-            },
-            {
               "horario": "13:00",
               "idioma": "Español",
               "formato": "3D"
+            },
+            {
+              "horario": "13:10",
+              "idioma": "Español",
+              "formato": "2D"
             },
             {
               "horario": "14:10",
@@ -723,14 +752,14 @@
               "formato": "2D"
             },
             {
-              "horario": "14:50",
-              "idioma": "Ingles",
-              "formato": "2D SUB"
-            },
-            {
-              "horario": "16:00",
+              "horario": "16:20",
               "idioma": "Español",
               "formato": "2D"
+            },
+            {
+              "horario": "16:55",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
             },
             {
               "horario": "17:20",
@@ -738,23 +767,27 @@
               "formato": "2D"
             },
             {
-              "horario": "19:00",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "f9926dbd-e1ae-42de-b789-352ac0c7644d",
-          "titulo": "EL DIABLO SABE TU NOMBRE",
-          "horarios": [
-            {
-              "horario": "10:20",
+              "horario": "19:30",
               "idioma": "Español",
               "formato": "2D"
             },
             {
-              "horario": "14:40",
+              "horario": "20:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "21:10",
+              "idioma": "Español",
+              "formato": "3D"
+            },
+            {
+              "horario": "22:20",
+              "idioma": "Ingles",
+              "formato": "2D SUB"
+            },
+            {
+              "horario": "22:40",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -765,14 +798,25 @@
           "titulo": "AVENGERS- DOOMSDAY Infinity Vision",
           "horarios": [
             {
-              "horario": "10:50",
+              "horario": "16:10",
               "idioma": "Español",
               "formato": "2D XL"
             },
             {
-              "horario": "16:20",
+              "horario": "22:00",
               "idioma": "Español",
               "formato": "2D XL"
+            }
+          ]
+        },
+        {
+          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
+          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+          "horarios": [
+            {
+              "horario": "15:15",
+              "idioma": "Español",
+              "formato": "2D"
             }
           ]
         },
@@ -793,16 +837,32 @@
           ]
         },
         {
-          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
-          "titulo": "DUNA: PARTE TRES",
+          "id": "f9926dbd-e1ae-42de-b789-352ac0c7644d",
+          "titulo": "EL DIABLO SABE TU NOMBRE",
           "horarios": [
             {
-              "horario": "15:40",
+              "horario": "14:40",
               "idioma": "Español",
               "formato": "2D"
             },
             {
-              "horario": "18:40",
+              "horario": "21:45",
+              "idioma": "Español",
+              "formato": "2D"
+            }
+          ]
+        },
+        {
+          "id": "cd98e136-2d1f-41e1-9f7b-07cb41b77f38",
+          "titulo": "DUNA: PARTE TRES",
+          "horarios": [
+            {
+              "horario": "17:30",
+              "idioma": "Español",
+              "formato": "2D"
+            },
+            {
+              "horario": "20:50",
               "idioma": "Ingles",
               "formato": "2D SUB"
             }
@@ -813,18 +873,7 @@
           "titulo": "SPIDERMAN: UN NUEVO (NUEVO) DÍA",
           "horarios": [
             {
-              "horario": "10:30",
-              "idioma": "Español",
-              "formato": "2D"
-            }
-          ]
-        },
-        {
-          "id": "36da3469-f2a2-4cbc-95ae-3c9b4e2c73a5",
-          "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-          "horarios": [
-            {
-              "horario": "13:30",
+              "horario": "12:15",
               "idioma": "Español",
               "formato": "2D"
             }
@@ -845,5 +894,5 @@
     }
   ],
   "cine": "MULTICINE",
-  "fecha": "31/12/2026"
+  "fecha": "1/1/2027"
 }
